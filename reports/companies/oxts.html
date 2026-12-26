@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OxTS（Oxford Technical Solutions） · 企业详情</title>
+<style>
+:root{--bg:#f3f5f8;--card:#fff;--ink:#1b2430;--muted:#5d6b7a;--line:#e2e8ef;--accent:#0f5c8c;--s:#c0392b;--a:#c2760e;--b:#2563eb;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.page{max-width:920px;margin:0 auto;padding:34px 18px 56px}
+.hero{background:linear-gradient(135deg,#0f2237 0%,#1a4a72 100%);color:#fff;border-radius:16px;padding:28px 30px;margin-bottom:16px}
+.kicker{margin:0 0 8px;font-size:11px;letter-spacing:.2em;color:#9cc4e4;text-transform:uppercase}
+.hero h1{margin:0 0 12px;font-size:25px;line-height:1.35;font-weight:700}
+.meta-line{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:#d6e5f1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:22px;line-height:1.25;color:#10243a}
+.stat span{font-size:12px;color:var(--muted)}
+.block{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:16px}
+.block h2{font-size:17px;margin:0 0 14px;display:flex;align-items:center;gap:9px;line-height:1.4}
+.block h2::before{content:"";flex:none;width:4px;height:17px;border-radius:2px;background:var(--accent)}
+.hint{font-size:12px;color:var(--muted);font-weight:400;margin-left:2px}
+.entry{border:1px solid var(--line);border-left:4px solid #b8c4d0;border-radius:10px;padding:13px 16px;margin-bottom:11px;background:#fcfdfe}
+.entry:last-child{margin-bottom:0}
+.entry.t-S{border-left-color:var(--s);background:#fffbfa}
+.entry.t-A{border-left-color:var(--a);background:#fffdf8}
+.entry.t-B{border-left-color:var(--b)}
+.entry-top{display:flex;gap:9px;align-items:flex-start;margin-bottom:5px}
+.entry h3{font-size:15.5px;margin:0;line-height:1.55;font-weight:650}
+.tier{flex:none;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;color:#fff;background:#64748b;margin-top:3px;line-height:1.5}
+.t-S .tier{background:var(--s)}.t-A .tier{background:var(--a)}.t-B .tier{background:var(--b)}
+.summary{margin:0 0 8px;color:#2b3a4a;font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-bottom:7px;align-items:center}
+.chip{background:#eef3f8;color:#2c587a;border-radius:999px;padding:1px 10px;font-size:12px}
+.chip.entity{background:#e6f0fa;color:#0f5c8c;font-weight:600;border:none;cursor:pointer;font-family:inherit;line-height:1.6}
+.chip.entity:hover{background:#d6e7f6;text-decoration:none}
+.src{font-size:13px;margin-top:3px}
+.src-label{display:inline-block;min-width:62px;color:var(--muted);font-size:12.5px}
+a{color:var(--accent);text-decoration:none;word-break:break-all}
+a:hover{text-decoration:underline}
+.group-title{font-size:13px;color:var(--muted);margin:15px 0 8px;font-weight:600;letter-spacing:.02em}
+.group-title:first-of-type{margin-top:4px}
+.note{font-size:14px;color:#33475b;margin:0 0 10px}
+ul.plain{margin:0;padding-left:20px;font-size:14px}
+ul.plain li{margin-bottom:5px}
+.empty{font-size:14px;color:var(--muted);margin:2px 0}
+.footer{font-size:12.5px;color:var(--muted);background:#eaeef3}
+.footer h2{font-size:14px;color:#3d4d5e}
+.footer h2::before{background:#8a97a6}
+.footer p{margin:0 0 6px}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:22px 20px}.hero h1{font-size:21px}.block{padding:17px 15px}}
+@media print{body{background:#fff}.block,.entry{break-inside:avoid}}
+.products{display:grid;gap:10px}
+.product{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fcfdfe}
+.product-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px}
+.product h3{margin:0;font-size:15px;padding-left:0;border-left:none}
+.product p{margin:0 0 4px;font-size:14px;color:#2b3a4a}
+.product .status{font-size:12.5px;color:var(--muted);margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:#eef3f8;color:#2c587a;border-radius:999px;padding:3px 12px;font-size:13px}
+.feed-list{list-style:none;margin:0;padding:0}
+.feed{display:flex;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.feed:first-child{padding-top:0}
+.feed:last-child{border-bottom:none;padding-bottom:0}
+.feed-date{flex:none;width:92px;font-size:12.5px;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.feed-body{min-width:0}
+.feed a.title{font-size:14.5px;font-weight:600}
+.feed .title-text{font-size:14.5px;font-weight:600;color:var(--ink)}
+.feed-summary{margin:3px 0 0;font-size:13px;color:#3a4b5d}
+.demo-badge{display:inline-block;font-size:11px;color:#8a5a12;background:#fdf1dc;border-radius:999px;padding:0 8px;line-height:1.7;margin-left:4px;vertical-align:1px}
+.feed-meta{font-size:12.5px;color:var(--muted);margin-top:3px}
+body.modal-open{overflow:hidden}
+.modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:flex-start;justify-content:center;padding:44px 16px}
+.modal[hidden]{display:none}
+.modal-backdrop{position:absolute;inset:0;background:rgba(10,22,36,.55)}
+.modal-panel{position:relative;background:var(--card);border-radius:16px;max-width:760px;width:100%;max-height:calc(100vh - 88px);overflow:auto;padding:26px 28px 24px;box-shadow:0 24px 60px rgba(8,24,42,.28)}
+.modal-close{position:sticky;top:0;float:right;border:none;background:#eef2f6;color:#36485b;width:32px;height:32px;border-radius:50%;font-size:20px;line-height:1;cursor:pointer;margin:-6px -8px 0 12px;z-index:1}
+.modal-close:hover{background:#e1e8f0}
+.modal-head{padding-right:30px}
+.modal .kicker{margin:0 0 4px;font-size:11px;letter-spacing:.18em;color:#5c7c9b}
+.modal h2{font-size:23px;margin:0 0 6px;color:#10243a}
+.modal .tagline{margin:0 0 10px;font-size:14px;color:#41576d}
+.modal .meta-line{color:var(--muted);font-size:13px;margin-bottom:14px}
+.modal .section-title{font-size:14.5px;margin:18px 0 8px;padding-left:9px;border-left:3px solid var(--accent);line-height:1.3}
+.modal .note{margin:0 0 6px;font-size:14px;color:#2b3a4a}
+.modal .product h3{font-size:15px;margin:0;padding-left:0;border-left:none}
+.modal .demo-tip{margin:16px 0 0;font-size:12px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+@media (max-width:640px){.modal{padding:18px 10px}.modal-panel{padding:20px 16px;max-height:calc(100vh - 36px)}}
+.hero-actions{margin-top:14px}
+.dir-btn{border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:6px 16px;font-size:13px;font-family:inherit;cursor:pointer;line-height:1.6}
+.dir-btn:hover{background:rgba(255,255,255,.22)}
+.dir-head{margin-bottom:10px}
+.dir-sub{font-size:13px;color:var(--muted);margin:4px 0 10px}
+.dir-search{width:100%;padding:9px 12px;border:1px solid #cfd9e4;border-radius:10px;font-size:14px;font-family:inherit;background:#fff;color:var(--ink);outline:none}
+.dir-search:focus{border-color:#7fa8ca;box-shadow:0 0 0 3px rgba(15,92,140,.12)}
+.letter-nav{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.letter-chip{border:1px solid var(--line);background:#f4f7fa;color:#36536d;border-radius:6px;min-width:26px;padding:2px 6px;font-size:12px;cursor:pointer;font-family:inherit;font-weight:600}
+.letter-chip:hover{background:#e3eef8;border-color:#a9c4d9}
+.dir-group{padding-top:2px}
+.dir-letter{font-size:15px;font-weight:800;color:#0f5c8c;margin:14px 0 8px;padding-bottom:4px;border-bottom:2px solid #e3ecf4;letter-spacing:.04em}
+.dir-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.dir-card{display:flex;flex-wrap:wrap;align-items:center;gap:5px 8px;text-align:left;width:100%;background:#fcfdfe;border:1px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.dir-card:hover{border-color:#9fbcd4;background:#f6fafd}
+.dir-card-name{font-size:14px;font-weight:650;line-height:1.45}
+.dir-card-country{font-size:12px;color:var(--muted);margin-left:auto;flex:none}
+.dir-card-foot{flex-basis:100%;display:flex;align-items:center;gap:8px;margin-top:1px}
+.dir-card-tags{display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:0}
+.dir-card-more{flex:none;font-size:11.5px;color:#0f5c8c;font-weight:600;opacity:.85}
+.mini-tag{font-size:11px;color:#2c587a;background:#eef3f8;border-radius:999px;padding:0 8px;line-height:1.8}
+.dir-count{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+.dir-demo-note{font-size:12px;color:var(--muted);margin:6px 0 0}
+.back-btn{border:none;background:#eef3f8;color:#1d4e75;border-radius:999px;padding:4px 12px;font-size:12.5px;cursor:pointer;font-family:inherit;margin-bottom:12px}
+.back-btn:hover{background:#e0ebf5}
+.en-name{margin:-2px 0 8px;font-size:12.5px;color:var(--muted);letter-spacing:.01em}
+@media (max-width:640px){.dir-grid{grid-template-columns:1fr}}
+
+.backlink{display:inline-block;font-size:13px;color:var(--accent);margin-bottom:12px}
+.hero.company .tagline{margin:0 0 12px;font-size:15px;color:#cfe2f1}
+.hero.company .meta-line a{color:#d6e5f1;text-decoration:underline}
+.hero.company .kicker{letter-spacing:.18em}
+</style>
+</head>
+<body>
+<main class="page">
+<a class="backlink" href="index.html">← 返回企业名录</a>
+<header class="hero company">
+<p class="kicker">COMPANY PROFILE</p>
+<h1>OxTS（Oxford Technical Solutions）</h1>
+<p class="tagline" style="font-size:13px;opacity:.85;margin-bottom:6px">Oxford Technical Solutions Ltd.</p>
+<div class="meta-line">
+<span>国家/地区 英国</span>
+</div>
+</header>
+<section class="block"><h2>公司简介</h2>
+<p class="note">英国 GNSS/INS 厂商，面向汽车测试、自动驾驶与机器人提供高精度定位与惯性测量。</p>
+</section>
+<section class="block"><h2>主要产品<span class="hint">3 项</span></h2><div class="products">
+<div class="product"><div class="product-head">
+<h3>RT3000 系列</h3>
+<span class="chip">GNSS/INS</span>
+</div>
+<p>面向 ADAS 与自动驾驶测试的实时 GNSS/INS</p>
+</div>
+<div class="product"><div class="product-head">
+<h3>xNAV 系列</h3>
+<span class="chip">GNSS/INS</span>
+</div>
+<p>面向自动驾驶开发的高精度组合导航</p>
+</div>
+<div class="product"><div class="product-head">
+<h3>惯性测量单元</h3>
+<span class="chip">IMU</span>
+</div>
+<p>面向车辆测试的 IMU 与数据采集</p>
+</div>
+</div></section>
+<section class="block"><h2>业务领域</h2><div class="tags">
+<span class="tag">GNSS/INS</span>
+<span class="tag">ADAS 测试</span>
+<span class="tag">组合导航</span>
+</div></section>
+<section class="block"><h2>相关动态<span class="hint">共 1 条</span></h2><ul class="feed-list">
+<li class="feed"><span class="feed-date">2026-12-19</span><div class="feed-body"><span class="title-text">OxTS 分享 RT3000 在自动驾驶测试中的应用</span><p class="feed-summary">面向 ADAS 开发的高精度定位测量方案（演示样例）。</p><div class="feed-meta">来源：示例数据（演示动态·虚构） · 应用动态 · 公开时间 2026-12-19 10:00 <span class="demo-badge">演示样例</span></div></div></li>
+</ul></section>
+<footer class="block footer">
+<p><strong>资料说明：</strong>企业信息为公开资料整理的企业索引，仅作行业参考，最新情况以企业官方发布为准。</p>
+<p>本页企业资料来自配置维护的企业档案，相关动态来自白名单内合法公开渠道收录条目，仅呈现标题摘要与原文链接，不转载全文。</p>
+<p><strong>免责声明：</strong>本报告内容基于合法公开渠道获取的信息整理，仅供参考，不构成任何投资、采购或技术决策建议。信息以原始来源为准，本产品不对其准确性、完整性与时效性作明示或默示保证。如来源方或权利人对内容有异议，请联系我们及时处理。</p>
+</footer>
+</main>
+</body>
+</html>

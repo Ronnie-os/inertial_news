@@ -1,0 +1,124 @@
+{
+  "note": "以下全部为虚构的演示样例数据（企业、媒体、事件均为占位），仅用于验证筛选、去重与报告流程，不代表真实新闻。",
+  "items": [
+    {
+      "source_id": "demo-official-01",
+      "published_at": "2026-12-26T09:10:00+08:00",
+      "title": "北辰惯导发布新一代战术级MEMS IMU，零偏稳定性提升至0.5°/h",
+      "summary": "北辰惯导推出新一代战术级 MEMS 惯性测量单元，零偏稳定性由 0.8°/h 提升至 0.5°/h，计划 2027 年一季度批量交付。",
+      "url": "https://example.com/news/beichen-imu-gen2"
+    },
+    {
+      "source_id": "demo-media-01",
+      "published_at": "2026-12-26T10:20:00+08:00",
+      "title": "北辰惯导推出战术级MEMS惯导新品，零偏稳定性达0.5°/h",
+      "summary": "据报道，北辰惯导新一代战术级 MEMS 惯导产品零偏稳定性达到 0.5°/h，较上一代提升约 37%，将面向无人机与无人车客户供货。",
+      "url": "https://example.com/media/beichen-imu-report"
+    },
+    {
+      "source_id": "demo-fin-01",
+      "published_at": "2026-12-25T16:40:00+08:00",
+      "title": "澜川微系统完成3亿元B轮融资，加速光纤陀螺产线扩产",
+      "summary": "澜川微系统宣布完成 3 亿元 B 轮融资，资金将用于光纤陀螺产能扩建与高精度惯性器件研发。",
+      "url": "https://example.com/fin/lanchuan-series-b"
+    },
+    {
+      "source_id": "demo-media-01",
+      "published_at": "2026-12-25T20:05:00+08:00",
+      "title": "澜川微系统3亿元B轮融资落地，资金投向光纤陀螺产能建设",
+      "summary": "澜川微系统 3 亿元 B 轮融资完成交割，募集资金主要用于光纤陀螺产线扩产及下一代惯性器件研发。",
+      "url": "https://example.com/media/lanchuan-series-b"
+    },
+    {
+      "source_id": "demo-official-02",
+      "published_at": "2026-12-25T14:00:00+08:00",
+      "title": "衡芯传感车规级MEMS加速度计通过AEC-Q100认证",
+      "summary": "衡芯传感宣布其车规级 MEMS 加速度计通过 AEC-Q100 Grade 1 认证，具备进入智能驾驶惯导模组供应链的资质条件。",
+      "url": "https://example.com/news/hengxin-aecq100"
+    },
+    {
+      "source_id": "demo-media-01",
+      "published_at": "2026-12-25T15:00:00+08:00",
+      "title": "衡芯传感任命新任首席技术官，负责MEMS陀螺研发",
+      "summary": "衡芯传感宣布任命新任首席技术官，将统筹 MEMS 陀螺仪与惯性测量单元的研发工作。",
+      "url": "https://example.com/media/hengxin-cto"
+    },
+    {
+      "source_id": "demo-general-01",
+      "published_at": "2026-12-26T08:30:00+08:00",
+      "title": "云枢智航发布搭载国产MEMS惯导的配送无人机方案",
+      "summary": "云枢智航发布面向城市配送场景的无人机方案，集成国产 MEMS 惯导与视觉定位，抗卫星信号拒止能力提升。",
+      "url": "https://example.com/general/yunshu-uav"
+    },
+    {
+      "source_id": "demo-selfmedia-01",
+      "published_at": "2026-12-26T11:00:00+08:00",
+      "title": "传衡芯传感获大额惯导订单，或成国产替代最大黑马",
+      "summary": "某自媒体称衡芯传感近期获得大额惯导系统订单，但未披露订单金额与来源，相关消息尚未获企业确认。",
+      "url": "https://example.com/selfmedia/rumor-hengxin"
+    },
+    {
+      "source_id": "demo-fin-01",
+      "published_at": "2026-12-26T07:50:00+08:00",
+      "title": "某新能源车企发布新款车型，CLTC续航突破1000公里",
+      "summary": "某新能源车企发布新一代纯电车型，搭载更大容量电池组，CLTC 综合续航突破 1000 公里。",
+      "url": "https://example.com/fin/ev-launch"
+    },
+    {
+      "source_id": "demo-general-01",
+      "published_at": "2026-12-25T18:20:00+08:00",
+      "title": "北斗高精度定位服务覆盖全国主要城市",
+      "summary": "相关运营方宣布北斗高精度定位服务已完成全国主要城市覆盖，面向共享出行与测绘场景开放。",
+      "url": "https://example.com/general/beidou-covering"
+    },
+    {
+      "source_id": "demo-official-01",
+      "published_at": "2026-12-18T10:00:00+08:00",
+      "title": "北辰惯导发布GNSS/INS组合导航模块，面向智能驾驶",
+      "summary": "北辰惯导发布新一代 GNSS/INS 组合导航模块，支持 RTK 与惯导紧耦合，主要面向智能驾驶与机器人客户。",
+      "url": "https://example.com/news/beichen-gnssins"
+    },
+    {
+      "source_id": "demo-media-01",
+      "published_at": "2026-12-24T15:00:00+08:00",
+      "title": "衡芯传感与云枢智航签署战略合作协议，惯导产品进入无人机供应链",
+      "summary": "双方签署战略合作协议，衡芯传感的 MEMS 惯导模组将进入云枢智航无人机供应体系，首批产品预计明年二季度交付。",
+      "url": "https://example.com/media/hengxin-yunshu-coop"
+    },
+    {
+      "source_id": "demo-general-01",
+      "published_at": "2026-12-24T18:00:00+08:00",
+      "title": "衡芯传感与云枢智航达成合作，惯导产品将用于无人机",
+      "summary": "衡芯传感与云枢智航达成合作，其 MEMS 惯导产品将用于后者物流无人机机型，首批交付预计 2027 年二季度启动。",
+      "url": "https://example.com/general/hengxin-yunshu"
+    },
+    {
+      "source_id": "demo-policy-01",
+      "published_at": "2026-12-23T10:00:00+08:00",
+      "title": "工信部门发布智能传感器产业三年行动计划，明确惯性器件自主化目标",
+      "summary": "行动计划提出到 2028 年提升高精度惯性器件自主保障能力，重点支持 MEMS 陀螺、光纤陀螺及组合导航技术攻关。",
+      "url": "https://example.com/policy/sensor-action-plan"
+    },
+    {
+      "source_id": "demo-fin-01",
+      "published_at": "2026-12-22T09:30:00+08:00",
+      "title": "衡芯传感前三季度营收同比增长35%，惯导业务收入占比提升至42%",
+      "summary": "衡芯传感披露前三季度经营数据，营收同比增长 35%，其中惯性导航相关业务收入占比提升至 42%。",
+      "url": "https://example.com/fin/hengxin-revenue"
+    },
+    {
+      "source_id": "demo-media-01",
+      "published_at": "2026-12-22T11:15:00+08:00",
+      "title": "澜川微系统推出微型光纤陀螺仪，体积缩小40%",
+      "summary": "澜川微系统发布新一代微型光纤陀螺仪，体积较上一代缩小 40%，主要面向无人机与车载稳定平台。",
+      "url": "https://example.com/media/lanchuan-fog-mini"
+    },
+    {
+      "source_id": "demo-official-01",
+      "published_at": "2026-12-21T15:30:00+08:00",
+      "title": "北辰惯导中标工程机械龙头企业惯导系统批量订单",
+      "summary": "北辰惯导中标某工程机械龙头企业的惯导系统批量采购项目，将为其挖掘机与矿卡机型提供姿态测量与定位产品。",
+      "url": "https://example.com/news/beichen-order"
+    }
+  ]
+}
