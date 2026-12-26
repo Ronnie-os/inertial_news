@@ -14,6 +14,7 @@ TIER_ORDER = {"S": 0, "A": 1, "B": 2, "C": 3}
 CATEGORY_LABEL = {
     "official": "官方", "regulator": "监管部门", "industry_media": "行业媒体",
     "financial_media": "财经媒体", "general_media": "综合媒体", "self_media": "自媒体",
+    "aggregator": "新闻聚合",
 }
 GROUP_OF_EVENT = {
     "融资并购": "公司动态", "订单合作": "公司动态", "业绩人事": "公司动态",

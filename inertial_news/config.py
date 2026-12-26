@@ -17,7 +17,7 @@ FORBIDDEN_TYPES = {"html_scrape", "scraper", "crawler", "webpage"}
 ALLOWED_ACCESS = {"public_feed", "licensed_api", "manual"}
 ALLOWED_CATEGORIES = {
     "official", "regulator", "industry_media", "financial_media",
-    "general_media", "self_media",
+    "general_media", "self_media", "aggregator",
 }
 
 DISCLAIMER = (

@@ -1,7 +1,6 @@
 """企业名录与企业详情：名录索引页、独立企业页，以及报告内嵌弹层所需数据。"""
 from __future__ import annotations
 
-import json
 import pathlib
 import re
 
@@ -32,12 +31,65 @@ def slug_map() -> dict[str, str]:
     return mapping
 
 
-def _aliases(profile: dict) -> list[str]:
-    name = profile.get("name", "")
-    base = re.sub(r"（[^）]*）", "", name).strip()
-    cands = [*profile.get("aliases", []), name, base, profile.get("en", "")]
-    return [a for a in dict.fromkeys(cands) if a and len(a) >= 2]
+_SUFFIX_TOKENS = {
+    "inc", "incorporated", "corp", "corporation", "co", "ltd", "limited", "llc", "gmbh", "ag", "ab", "as",
+    "nv", "sa", "sas", "plc", "group", "holdings", "holding", "technologies", "technology", "electronics",
+    "systems", "international", "company", "pte", "pty", "kk", "communications", "industries", "devices",
+    "the",
+}
+_GENERIC_TOKENS = {
+    "advanced", "analog", "silicon", "sensing", "navigation", "inertial", "sensor", "sensors", "energy", "micro",
+    "united", "israel", "general", "american", "precision", "universal", "applied", "digital", "global",
+    "standard", "technology", "electronics", "systems", "beijing", "shanghai", "shenzhen", "chengdu", "wuhan",
+    "xian", "hangzhou", "guangzhou", "zhuhai", "suzhou", "nanjing", "tianjin", "changsha", "wuxi", "hebei",
+    "anhui", "hunan", "shandong", "china", "robert", "parker", "oxford", "aviation", "automation", "sciences",
+    "defense", "defence", "optical", "optics", "photoelectricity", "microsystems", "gyro", "limited",
+}
 
+
+def _aliases(profile: dict) -> list[str]:
+    """企业名/别名/英文名/括号译名 → 用于匹配新闻标题与摘要的别名集合。"""
+    name = profile.get("name", "")
+    cands: list[str] = list(profile.get("aliases", []))
+    cands.append(name)
+    cands.append(re.sub(r"（[^）]*）", "", name).strip())
+    for m in re.findall(r"（([^）]+)）", name):
+        if any(x in m for x in ("旗下", "示例")):
+            continue
+        cleaned_cn = m.replace("原", "").strip()
+        if cleaned_cn:
+            cands.append(cleaned_cn)
+    for part in re.split(r"[/,;]", profile.get("en", "")):
+        tokens: list[str] = []
+        for raw in part.split():
+            t = raw.strip(".,&()\u2019'")
+            if not t:
+                continue
+            low = t.lower().rstrip(".")
+            if low in _SUFFIX_TOKENS:
+                continue
+            tokens.append(t)
+        if not tokens:
+            continue
+        joined = " ".join(tokens)
+        if len(joined) >= 3:
+            cands.append(joined)
+        for t in tokens:
+            t_clean = t.strip(".,&")
+            if len(t_clean) >= 4 and t_clean.lower() not in _GENERIC_TOKENS:
+                cands.append(t_clean)
+        if len(tokens) >= 2:
+            cands.append(" ".join(tokens[:2]))
+    out: list[str] = []
+    for a in cands:
+        a = re.sub(r"\s+", " ", a).strip(" .,&")
+        if len(a) < 3:
+            continue
+        if a.lower().rstrip(".") in _SUFFIX_TOKENS:
+            continue
+        if a not in out:
+            out.append(a)
+    return out
 
 def related_items_for(profile: dict, items: list[dict], sources: dict[str, dict]) -> list[dict]:
     """匹配企业相关动态：标题/摘要出现企业名或别名；自媒体（权威 1）不进入企业页。"""
@@ -53,32 +105,6 @@ def related_items_for(profile: dict, items: list[dict], sources: dict[str, dict]
     related.sort(key=lambda x: x["published_at"], reverse=True)
     return related
 
-
-
-def _load_updates() -> dict:
-    path = config.DATA_DIR / "fixtures" / "company_updates.json"
-    if not path.exists():
-        return {}
-    with open(path, encoding="utf-8") as f:
-        return json.load(f).get("updates", {})
-
-
-def _profile_updates(profile: dict) -> list[dict]:
-    """企业详情页的演示动态条目（明确标注 demo 标记）。"""
-    return [
-        {
-            "date": u["published_at"][:10],
-            "title": u["title"],
-            "url": "",
-            "source": u.get("source", "示例数据（演示动态·虚构）"),
-            "published_at": fmt_time(u["published_at"]),
-            "issues": [],
-            "type": u.get("type", ""),
-            "summary": u.get("summary", ""),
-            "demo": True,
-        }
-        for u in _load_updates().get(profile["slug"], [])
-    ]
 
 
 def _page(title: str, body: list[str], extra: str = "") -> str:
@@ -132,7 +158,6 @@ def _sorted_related(profile: dict, related: list[dict], sources: dict[str, dict]
         }
         for it in related[:12]
     ]
-    entries += _profile_updates(profile)
     entries.sort(key=lambda e: e["published_at"], reverse=True)
     return entries[:12]
 
