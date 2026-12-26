@@ -78,8 +78,6 @@ def overview_text(rep: dict) -> str:
         f"领域相关 {st['relevant']} 条，去重后 {st['clusters']} 起事件；"
         f"入选 {st['selected']} 条（S 级 {t['S']} / A 级 {t['A']} / B 级 {t['B']}）。"
     )
-    if rep["kind"] == "weekly" and st["already_covered"]:
-        text += f"另有 {st['already_covered']} 起事件已由日报覆盖，未重复计入。"
     if st["selected"] == 0:
         text += "本期无达到发布门槛的重大更新。"
     return text
@@ -96,8 +94,8 @@ def trend_bullets(rep: dict) -> list[str]:
     if entities:
         bullets.append("活跃主体：" + "、".join(f"{k}（{v} 起）" for k, v in entities[:3]) + "。")
     bullets.append(
-        f"去重与覆盖：窗口内去重后共 {st['clusters']} 起事件；"
-        f"{st['already_covered']} 起已由日报发布未重复计入；{st['skipped_c']} 条 C 级条目（含自媒体线索）未入选。"
+        f"筛选情况：窗口内去重后共 {st['clusters']} 起事件；"
+        f"{st['skipped_c']} 条 C 级条目（来源级别或影响不足）未入选。"
     )
     if st["truncated"]:
         bullets.append(f"超出周报条目上限未展示：{st['truncated']} 起。")
@@ -349,7 +347,7 @@ def stats_tiles(rep: dict) -> str:
     if rep["kind"] == "daily":
         tiles = [(st["scanned"], "窗口内条目"), (st["clusters"], "去重后事件"), (st["selected"], "入选条目"), (st["skipped_c"], "C 级剔除")]
     else:
-        tiles = [(st["scanned"], "窗口内条目"), (st["clusters"], "去重后事件"), (st["selected"], "入选条目"), (st["already_covered"], "日报已覆盖")]
+        tiles = [(st["scanned"], "窗口内条目"), (st["relevant"], "领域相关"), (st["clusters"], "去重后事件"), (st["selected"], "入选条目")]
     return '<section class="stats">' + "".join(f'<div class="stat"><b>{v}</b><span>{esc(label)}</span></div>' for v, label in tiles) + "</section>"
 
 

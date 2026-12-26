@@ -223,5 +223,43 @@
       "certification",
       "partnership"
     ]
-  }
+  },
+  "strong_terms": [
+    "惯性导航",
+    "惯导",
+    "惯性测量单元",
+    "光纤陀螺",
+    "激光陀螺",
+    "MEMS陀螺",
+    "组合导航",
+    "惯性器件",
+    "惯性传感器",
+    "姿态航向",
+    "零偏",
+    "标定",
+    "GNSS/INS",
+    "AHRS",
+    "inertial navigation",
+    "inertial measurement",
+    "inertial sensor",
+    "fiber optic gyro",
+    "ring laser gyro",
+    "MEMS gyro"
+  ],
+  "exclude_title_terms": [
+    "股价",
+    "涨幅",
+    "跌幅",
+    "涨停",
+    "跌停",
+    "浮亏",
+    "浮盈",
+    "基金重仓",
+    "龙虎榜",
+    "融资余额",
+    "大宗交易",
+    "盘中异动",
+    "收盘价",
+    "主力资金"
+  ]
 }

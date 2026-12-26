@@ -28,12 +28,14 @@ DAILY_MAX, WEEKLY_MAX, HEADLINE_MAX = 10, 25, 5
 def evaluate_item(item: dict, source: dict, kw: dict) -> dict:
     title, summary = item["title"], item.get("summary", "")
     core, adj = relevance.term_hits(title, summary, kw)
+    strong_terms = set(kw.get("strong_terms", []))
+    strong = [t for t in core if t in strong_terms]
     event_type = relevance.classify_event(title, summary, kw)
     bonus = relevance.impact_bonus(title, summary, kw)
     comp = relevance.completeness(title, summary)
     score, tier = rank.grade(source["authority"], event_type, bonus, comp)
     return {
-        "core": core, "adjacent": adj,
+        "core": core, "strong": strong, "adjacent": adj,
         "event_type": event_type, "impact_bonus": bonus, "completeness": comp,
         "score": score, "tier": tier, "authority": source["authority"],
         "source_name": source["name"],
@@ -67,7 +69,11 @@ def build_report(kind: str, as_of: datetime, items: list[dict], sources: list[di
     excluded: Counter = Counter()
     valid: list[dict] = []
     skipped_c = 0
+    noise_terms = kw.get("exclude_title_terms", [])
     for it in window:
+        if any(term in it["title"] for term in noise_terms):
+            excluded["行情快讯/非事件信息"] += 1
+            continue
         src = src_map.get(it["source_id"])
         if src is None:
             excluded["来源不在白名单"] += 1
@@ -81,6 +87,9 @@ def build_report(kind: str, as_of: datetime, items: list[dict], sources: list[di
                 excluded["仅命中相邻领域词，无惯性导航核心词"] += 1
             else:
                 excluded["领域无关"] += 1
+            continue
+        if not meta["strong"] and not meta["adjacent"]:
+            excluded["仅命中通用传感器词，缺少惯性导航场景"] += 1
             continue
         if meta["tier"] == "C":
             # C 级（含自媒体线索）不进入聚类与佐证，仅计数备查
