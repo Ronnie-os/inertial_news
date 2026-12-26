@@ -1,9 +1,7 @@
 name: weekly-update
 
+# 自动更新已停止：仅保留手动触发（workflow_dispatch），不再定时运行
 on:
-  schedule:
-    # 每周一 UTC 00:00 = 北京时间 08:00 自动更新
-    - cron: "0 0 * * 1"
   workflow_dispatch:
 
 permissions:
