@@ -10,7 +10,10 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ]
+      ],
+      "summary_ai": "北辰惯导发布新一代战术级MEMS惯性测量单元，零偏稳定性由0.8°/h提升至0.5°/h，计划2027年一季度批量交付。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:01+08:00"
     },
     "5ed66677abdb": {
       "id": "5ed66677abdb",
@@ -22,7 +25,10 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ]
+      ],
+      "summary_ai": "北辰惯导推出新一代战术级MEMS惯导产品，零偏稳定性达0.5°/h，较上一代提升约37%，将面向无人机与无人车客户供货。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:00+08:00"
     },
     "4614ed9523e6": {
       "id": "4614ed9523e6",
@@ -34,7 +40,10 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ]
+      ],
+      "summary_ai": "澜川微系统完成3亿元B轮融资，资金用于光纤陀螺产能扩建及高精度惯性器件研发。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:06+08:00"
     },
     "0773f47d9269": {
       "id": "0773f47d9269",
@@ -46,7 +55,10 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ]
+      ],
+      "summary_ai": "澜川微系统完成3亿元B轮融资交割，资金主要用于光纤陀螺产线扩产及下一代惯性器件研发。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:03+08:00"
     },
     "d6bb94d65a68": {
       "id": "d6bb94d65a68",
@@ -58,7 +70,10 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ]
+      ],
+      "summary_ai": "衡芯传感宣布其车规级MEMS加速度计通过AEC-Q100 Grade 1认证，具备进入智能驾驶惯导模组供应链的资质条件。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:08+08:00"
     },
     "102fa491b5e8": {
       "id": "102fa491b5e8",
@@ -70,7 +85,10 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ]
+      ],
+      "summary_ai": "衡芯传感宣布任命新任首席技术官，由其统筹MEMS陀螺仪与惯性测量单元的研发工作。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:07+08:00"
     },
     "85508eb7f7a4": {
       "id": "85508eb7f7a4",
@@ -82,7 +100,10 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ]
+      ],
+      "summary_ai": "云枢智航发布面向城市配送的无人机方案，集成国产MEMS惯导与视觉定位，提升抗卫星信号拒止能力。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:01+08:00"
     },
     "8362bdb287db": {
       "id": "8362bdb287db",
@@ -92,7 +113,10 @@
       "url": "https://example.com/selfmedia/rumor-hengxin",
       "published_at": "2026-12-26T11:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "自媒体称衡芯传感近期获大额惯导系统订单，但未披露金额与来源，消息尚未获企业确认。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:50:58+08:00"
     },
     "89892c13b43e": {
       "id": "89892c13b43e",
@@ -102,7 +126,10 @@
       "url": "https://example.com/fin/ev-launch",
       "published_at": "2026-12-26T07:50:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "某新能源车企发布新一代纯电车型，搭载更大容量电池组，CLTC综合续航突破1000公里。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:02+08:00"
     },
     "81fccb1e2ee4": {
       "id": "81fccb1e2ee4",
@@ -112,7 +139,10 @@
       "url": "https://example.com/general/beidou-covering",
       "published_at": "2026-12-25T18:20:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "相关运营方宣布，北斗高精度定位服务已完成全国主要城市覆盖，面向共享出行与测绘场景开放。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:04+08:00"
     },
     "264477d1c44d": {
       "id": "264477d1c44d",
@@ -122,7 +152,10 @@
       "url": "https://example.com/news/beichen-gnssins",
       "published_at": "2026-12-18T10:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "北辰惯导发布新一代GNSS/INS组合导航模块，支持RTK与惯导紧耦合，面向智能驾驶与机器人客户。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:14+08:00"
     },
     "0b557efe20b2": {
       "id": "0b557efe20b2",
@@ -132,7 +165,10 @@
       "url": "https://example.com/media/hengxin-yunshu-coop",
       "published_at": "2026-12-24T15:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "衡芯传感与云枢智航签署战略合作协议，其MEMS惯导模组将进入云枢智航无人机供应体系，首批产品预计明年二季度交付。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:09+08:00"
     },
     "2b2a30748c7e": {
       "id": "2b2a30748c7e",
@@ -142,7 +178,10 @@
       "url": "https://example.com/general/hengxin-yunshu",
       "published_at": "2026-12-24T18:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "衡芯传感与云枢智航达成合作，其MEMS惯导产品将用于云枢智航物流无人机机型，首批交付预计2027年二季度启动。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:08+08:00"
     },
     "87162f298081": {
       "id": "87162f298081",
@@ -152,7 +191,10 @@
       "url": "https://example.com/policy/sensor-action-plan",
       "published_at": "2026-12-23T10:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "工信部门发布智能传感器产业三年行动计划，提出到2028年提升高精度惯性器件自主保障能力，重点支持MEMS陀螺、光纤陀螺及组合导航技术攻关。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:10+08:00"
     },
     "8f019ab4b356": {
       "id": "8f019ab4b356",
@@ -162,7 +204,10 @@
       "url": "https://example.com/fin/hengxin-revenue",
       "published_at": "2026-12-22T09:30:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "衡芯传感披露前三季度经营数据，营收同比增长35%，惯性导航相关业务收入占比提升至42%。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:12+08:00"
     },
     "aaa6ba2567f7": {
       "id": "aaa6ba2567f7",
@@ -172,7 +217,10 @@
       "url": "https://example.com/media/lanchuan-fog-mini",
       "published_at": "2026-12-22T11:15:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "澜川微系统发布新一代微型光纤陀螺仪，体积较上一代缩小40%，主要面向无人机与车载稳定平台。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:11+08:00"
     },
     "9fb2cd1d4139": {
       "id": "9fb2cd1d4139",
@@ -182,27 +230,30 @@
       "url": "https://example.com/news/beichen-order",
       "published_at": "2026-12-21T15:30:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": []
+      "published_in": [],
+      "summary_ai": "北辰惯导中标某工程机械龙头企业惯导系统批量采购项目，将为挖掘机与矿卡机型提供姿态测量与定位产品。",
+      "ai_model": "deepseek-chat",
+      "ai_enriched_at": "2026-12-26T16:51:13+08:00"
     }
   },
   "issues": [
     {
-      "issue_id": "W2026-W52",
-      "kind": "weekly",
-      "as_of": "2026-12-26T12:00:00+08:00",
-      "generated_at": "2026-12-26T16:17:45+08:00",
-      "selected": 5,
-      "md": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\weekly\\W2026-W52.md",
-      "html": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\weekly\\W2026-W52.html"
-    },
-    {
       "issue_id": "D2026-12-26",
       "kind": "daily",
-      "as_of": "2026-12-26T12:00:00+08:00",
-      "generated_at": "2026-12-26T16:49:13+08:00",
+      "as_of": "2026-12-26T16:51:14+08:00",
+      "generated_at": "2026-12-26T16:51:14+08:00",
+      "selected": 3,
+      "md": "/home/runner/work/inertial_news/inertial_news/reports/daily/D2026-12-26.md",
+      "html": "/home/runner/work/inertial_news/inertial_news/reports/daily/D2026-12-26.html"
+    },
+    {
+      "issue_id": "W2026-W52",
+      "kind": "weekly",
+      "as_of": "2026-12-26T16:51:15+08:00",
+      "generated_at": "2026-12-26T16:51:15+08:00",
       "selected": 5,
-      "md": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\daily\\D2026-12-26.md",
-      "html": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\daily\\D2026-12-26.html"
+      "md": "/home/runner/work/inertial_news/inertial_news/reports/weekly/W2026-W52.md",
+      "html": "/home/runner/work/inertial_news/inertial_news/reports/weekly/W2026-W52.html"
     }
   ]
 }
