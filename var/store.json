@@ -1,240 +1,5 @@
 {
   "items": {
-    "0f44783772b8": {
-      "id": "0f44783772b8",
-      "source_id": "demo-official-01",
-      "title": "北辰惯导发布新一代战术级MEMS IMU，零偏稳定性提升至0.5°/h",
-      "summary": "北辰惯导推出新一代战术级 MEMS 惯性测量单元，零偏稳定性由 0.8°/h 提升至 0.5°/h，计划 2027 年一季度批量交付。",
-      "url": "https://example.com/news/beichen-imu-gen2",
-      "published_at": "2026-12-26T09:10:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [
-        "D2026-12-26"
-      ],
-      "summary_ai": "北辰惯导发布新一代战术级MEMS惯性测量单元，零偏稳定性由0.8°/h提升至0.5°/h，计划2027年一季度批量交付。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:45+08:00"
-    },
-    "5ed66677abdb": {
-      "id": "5ed66677abdb",
-      "source_id": "demo-media-01",
-      "title": "北辰惯导推出战术级MEMS惯导新品，零偏稳定性达0.5°/h",
-      "summary": "据报道，北辰惯导新一代战术级 MEMS 惯导产品零偏稳定性达到 0.5°/h，较上一代提升约 37%，将面向无人机与无人车客户供货。",
-      "url": "https://example.com/media/beichen-imu-report",
-      "published_at": "2026-12-26T10:20:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [
-        "D2026-12-26"
-      ],
-      "summary_ai": "北辰惯导推出新一代战术级MEMS惯导产品，零偏稳定性达0.5°/h，较上一代提升约37%，将面向无人机与无人车客户供货。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:44+08:00"
-    },
-    "4614ed9523e6": {
-      "id": "4614ed9523e6",
-      "source_id": "demo-fin-01",
-      "title": "澜川微系统完成3亿元B轮融资，加速光纤陀螺产线扩产",
-      "summary": "澜川微系统宣布完成 3 亿元 B 轮融资，资金将用于光纤陀螺产能扩建与高精度惯性器件研发。",
-      "url": "https://example.com/fin/lanchuan-series-b",
-      "published_at": "2026-12-25T16:40:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [
-        "D2026-12-26"
-      ],
-      "summary_ai": "澜川微系统完成3亿元B轮融资，资金用于光纤陀螺产能扩建及高精度惯性器件研发。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:49+08:00"
-    },
-    "0773f47d9269": {
-      "id": "0773f47d9269",
-      "source_id": "demo-media-01",
-      "title": "澜川微系统3亿元B轮融资落地，资金投向光纤陀螺产能建设",
-      "summary": "澜川微系统 3 亿元 B 轮融资完成交割，募集资金主要用于光纤陀螺产线扩产及下一代惯性器件研发。",
-      "url": "https://example.com/media/lanchuan-series-b",
-      "published_at": "2026-12-25T20:05:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [
-        "D2026-12-26"
-      ],
-      "summary_ai": "澜川微系统完成3亿元B轮融资交割，资金主要用于光纤陀螺产线扩产及下一代惯性器件研发。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:47+08:00"
-    },
-    "d6bb94d65a68": {
-      "id": "d6bb94d65a68",
-      "source_id": "demo-official-02",
-      "title": "衡芯传感车规级MEMS加速度计通过AEC-Q100认证",
-      "summary": "衡芯传感宣布其车规级 MEMS 加速度计通过 AEC-Q100 Grade 1 认证，具备进入智能驾驶惯导模组供应链的资质条件。",
-      "url": "https://example.com/news/hengxin-aecq100",
-      "published_at": "2026-12-25T14:00:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [
-        "D2026-12-26"
-      ],
-      "summary_ai": "衡芯传感宣布其车规级MEMS加速度计通过AEC-Q100 Grade 1认证，具备进入智能驾驶惯导模组供应链的资质条件。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:51+08:00"
-    },
-    "102fa491b5e8": {
-      "id": "102fa491b5e8",
-      "source_id": "demo-media-01",
-      "title": "衡芯传感任命新任首席技术官，负责MEMS陀螺研发",
-      "summary": "衡芯传感宣布任命新任首席技术官，将统筹 MEMS 陀螺仪与惯性测量单元的研发工作。",
-      "url": "https://example.com/media/hengxin-cto",
-      "published_at": "2026-12-25T15:00:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [
-        "D2026-12-26"
-      ],
-      "summary_ai": "衡芯传感宣布任命新任首席技术官，统筹MEMS陀螺仪与惯性测量单元研发工作。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:50+08:00"
-    },
-    "85508eb7f7a4": {
-      "id": "85508eb7f7a4",
-      "source_id": "demo-general-01",
-      "title": "云枢智航发布搭载国产MEMS惯导的配送无人机方案",
-      "summary": "云枢智航发布面向城市配送场景的无人机方案，集成国产 MEMS 惯导与视觉定位，抗卫星信号拒止能力提升。",
-      "url": "https://example.com/general/yunshu-uav",
-      "published_at": "2026-12-26T08:30:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [
-        "D2026-12-26"
-      ],
-      "summary_ai": "云枢智航发布面向城市配送场景的无人机方案，集成国产MEMS惯导与视觉定位，提升抗卫星信号拒止能力。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:45+08:00"
-    },
-    "8362bdb287db": {
-      "id": "8362bdb287db",
-      "source_id": "demo-selfmedia-01",
-      "title": "传衡芯传感获大额惯导订单，或成国产替代最大黑马",
-      "summary": "某自媒体称衡芯传感近期获得大额惯导系统订单，但未披露订单金额与来源，相关消息尚未获企业确认。",
-      "url": "https://example.com/selfmedia/rumor-hengxin",
-      "published_at": "2026-12-26T11:00:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "自媒体称衡芯传感近期获大额惯导系统订单，未披露金额与来源，企业尚未确认。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:43+08:00"
-    },
-    "89892c13b43e": {
-      "id": "89892c13b43e",
-      "source_id": "demo-fin-01",
-      "title": "某新能源车企发布新款车型，CLTC续航突破1000公里",
-      "summary": "某新能源车企发布新一代纯电车型，搭载更大容量电池组，CLTC 综合续航突破 1000 公里。",
-      "url": "https://example.com/fin/ev-launch",
-      "published_at": "2026-12-26T07:50:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "某新能源车企发布新一代纯电车型，搭载更大容量电池组，CLTC综合续航突破1000公里。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:46+08:00"
-    },
-    "81fccb1e2ee4": {
-      "id": "81fccb1e2ee4",
-      "source_id": "demo-general-01",
-      "title": "北斗高精度定位服务覆盖全国主要城市",
-      "summary": "相关运营方宣布北斗高精度定位服务已完成全国主要城市覆盖，面向共享出行与测绘场景开放。",
-      "url": "https://example.com/general/beidou-covering",
-      "published_at": "2026-12-25T18:20:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "相关运营方宣布，北斗高精度定位服务已完成全国主要城市覆盖，面向共享出行与测绘场景开放。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:48+08:00"
-    },
-    "264477d1c44d": {
-      "id": "264477d1c44d",
-      "source_id": "demo-official-01",
-      "title": "北辰惯导发布GNSS/INS组合导航模块，面向智能驾驶",
-      "summary": "北辰惯导发布新一代 GNSS/INS 组合导航模块，支持 RTK 与惯导紧耦合，主要面向智能驾驶与机器人客户。",
-      "url": "https://example.com/news/beichen-gnssins",
-      "published_at": "2026-12-18T10:00:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "北辰惯导发布新一代GNSS/INS组合导航模块，支持RTK与惯导紧耦合，面向智能驾驶与机器人客户。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:13:10+08:00"
-    },
-    "0b557efe20b2": {
-      "id": "0b557efe20b2",
-      "source_id": "demo-media-01",
-      "title": "衡芯传感与云枢智航签署战略合作协议，惯导产品进入无人机供应链",
-      "summary": "双方签署战略合作协议，衡芯传感的 MEMS 惯导模组将进入云枢智航无人机供应体系，首批产品预计明年二季度交付。",
-      "url": "https://example.com/media/hengxin-yunshu-coop",
-      "published_at": "2026-12-24T15:00:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "衡芯传感与云枢智航签署战略合作协议，其MEMS惯导模组将进入云枢智航无人机供应体系，首批产品预计明年二季度交付。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:55+08:00"
-    },
-    "2b2a30748c7e": {
-      "id": "2b2a30748c7e",
-      "source_id": "demo-general-01",
-      "title": "衡芯传感与云枢智航达成合作，惯导产品将用于无人机",
-      "summary": "衡芯传感与云枢智航达成合作，其 MEMS 惯导产品将用于后者物流无人机机型，首批交付预计 2027 年二季度启动。",
-      "url": "https://example.com/general/hengxin-yunshu",
-      "published_at": "2026-12-24T18:00:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "衡芯传感与云枢智航达成合作，其MEMS惯导产品将用于云枢智航物流无人机机型，首批交付预计2027年二季度启动。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:54+08:00"
-    },
-    "87162f298081": {
-      "id": "87162f298081",
-      "source_id": "demo-policy-01",
-      "title": "工信部门发布智能传感器产业三年行动计划，明确惯性器件自主化目标",
-      "summary": "行动计划提出到 2028 年提升高精度惯性器件自主保障能力，重点支持 MEMS 陀螺、光纤陀螺及组合导航技术攻关。",
-      "url": "https://example.com/policy/sensor-action-plan",
-      "published_at": "2026-12-23T10:00:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "工信部门发布智能传感器产业三年行动计划，提出到2028年提升高精度惯性器件自主保障能力，重点支持MEMS陀螺、光纤陀螺及组合导航技术攻关。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:12:57+08:00"
-    },
-    "8f019ab4b356": {
-      "id": "8f019ab4b356",
-      "source_id": "demo-fin-01",
-      "title": "衡芯传感前三季度营收同比增长35%，惯导业务收入占比提升至42%",
-      "summary": "衡芯传感披露前三季度经营数据，营收同比增长 35%，其中惯性导航相关业务收入占比提升至 42%。",
-      "url": "https://example.com/fin/hengxin-revenue",
-      "published_at": "2026-12-22T09:30:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "衡芯传感披露前三季度经营数据，营收同比增长35%，惯性导航相关业务收入占比提升至42%。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:13:01+08:00"
-    },
-    "aaa6ba2567f7": {
-      "id": "aaa6ba2567f7",
-      "source_id": "demo-media-01",
-      "title": "澜川微系统推出微型光纤陀螺仪，体积缩小40%",
-      "summary": "澜川微系统发布新一代微型光纤陀螺仪，体积较上一代缩小 40%，主要面向无人机与车载稳定平台。",
-      "url": "https://example.com/media/lanchuan-fog-mini",
-      "published_at": "2026-12-22T11:15:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "澜川微系统发布新一代微型光纤陀螺仪，体积较上一代缩小40%，主要面向无人机与车载稳定平台。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:13:00+08:00"
-    },
-    "9fb2cd1d4139": {
-      "id": "9fb2cd1d4139",
-      "source_id": "demo-official-01",
-      "title": "北辰惯导中标工程机械龙头企业惯导系统批量订单",
-      "summary": "北辰惯导中标某工程机械龙头企业的惯导系统批量采购项目，将为其挖掘机与矿卡机型提供姿态测量与定位产品。",
-      "url": "https://example.com/news/beichen-order",
-      "published_at": "2026-12-21T15:30:00+08:00",
-      "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "北辰惯导中标某工程机械龙头企业惯导系统批量采购项目，将为挖掘机与矿卡机型提供姿态测量与定位产品。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:13:04+08:00"
-    },
     "158376f81464": {
       "id": "158376f81464",
       "source_id": "gnews-cn-inertial",
@@ -269,10 +34,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TeFBXYmRHMmFYX0pCeVppRmdYOEdnNXZzMVQ3RmJseF9BV3BqOEt0WEdLTW5hdHQ1Tlg1a1dYYTI0aFE2QjZSMW03Nk41VG1fOXBPdUpUVVNtMlo4WWtBMnFvUTcydGU0TGNv?oc=5",
       "published_at": "2026-12-14T23:17:52+08:00",
       "fetched_at": "2026-12-26T17:12:38+08:00",
-      "published_in": [],
-      "summary_ai": "长盈通(688143.SH)长期专注惯性导航核心光器件领域的研发、生产与销售业务。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:54+08:00"
+      "published_in": []
     },
     "64b99a883401": {
       "id": "64b99a883401",
@@ -312,10 +74,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aSE9SUTB4TnpJamp5a0xYcmdiampzelhxV2tZeWN1RW9IUkNfZkhKRUM2UUJ4QkZEMlBrZmVWQ0R2WlgzT2RTM2laSjNpQW1iLWlQbzlKdF9PVHJuQjE2YkE3T2M?oc=5",
       "published_at": "2026-12-11T16:50:40+08:00",
       "fetched_at": "2026-12-26T17:12:38+08:00",
-      "published_in": [],
-      "summary_ai": "天箭惯性“先进传感+导航探测”综合解决方案在珠海航展亮相。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:00+08:00"
+      "published_in": []
     },
     "92a6fe58a196": {
       "id": "92a6fe58a196",
@@ -365,10 +124,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzSjY4c1d3WWVVYUIxUHI0Q2VnSlBXZnlGLWpBenB1N1NFZW5MRW9wVXk5bVJISDNnTmExX3NUVUNDeHlUWjgzQ0x6S21aZ2p6aGtZ?oc=5",
       "published_at": "2026-12-12T08:15:00+08:00",
       "fetched_at": "2026-12-26T17:12:38+08:00",
-      "published_in": [],
-      "summary_ai": "天羿领航完成B+轮融资，该公司为高端MEMS惯性传感器厂商。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:59+08:00"
+      "published_in": []
     },
     "8f944cd04acd": {
       "id": "8f944cd04acd",
@@ -658,10 +414,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybS1nQTR1QW9YTF8tTVN3OU1ITk9sbVpvckcxUzJ4eG02RXlSNnlHRWZMMWFwRFF6MmQ4NEM3WVlRUk9PWVBUTTY2TWZVM1oyS1kwbnBTRmR2ODhiUnZoeFpB?oc=5",
       "published_at": "2026-12-15T23:32:50+08:00",
       "fetched_at": "2026-12-26T17:12:38+08:00",
-      "published_in": [],
-      "summary_ai": "盟升电子正在筹划重大资产重组，公司股票已停牌。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:53+08:00"
+      "published_in": []
     },
     "d0c1818b4096": {
       "id": "d0c1818b4096",
@@ -794,10 +547,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TeFBXYmRHMmFYX0pCeVppRmdYOEdnNXZzMVQ3RmJseF9BV3BqOEt0WEdLTW5hdHQ1Tlg1a1dYYTI0aFE2QjZSMW03Nk41VG1fOXBPdUpUVVNtMlo4WWtBMnFvUTcydGU0TGNv?oc=5",
       "published_at": "2026-12-14T23:17:52+08:00",
       "fetched_at": "2026-12-26T17:12:38+08:00",
-      "published_in": [],
-      "summary_ai": "长盈通(688143.SH)长期专注惯性导航核心光器件领域的研发、生产与销售业务。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:55+08:00"
+      "published_in": []
     },
     "09978002556a": {
       "id": "09978002556a",
@@ -1314,10 +1064,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1paXlPM0IyWm1FQ0I0a0dubERaSWF3NzhUX2xzMURGOXl1X2pULWVmcHRGMmNyWGdSV0tfX3pnanA2M2ZqNGpkUWFqX01BalVhcEVB?oc=5",
       "published_at": "2026-12-14T08:15:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "东南大学开发出基于机械差分架构的MEMS陀螺仪，显著提升环境鲁棒性。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:56+08:00"
+      "published_in": []
     },
     "2696b30b0dca": {
       "id": "2696b30b0dca",
@@ -1410,10 +1157,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xOWpyb01PQ1JxdmhzUlVqLUdvQkh1UVJ3dmJNVlcwbnVaVHhWbWRSWE5SSHVuOXNYWjlUZkZLYlhJdGp6VUZFUlo5QkozRXM3MlMw?oc=5",
       "published_at": "2026-12-10T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "天箭惯性在中国航展发布硅光陀螺仪和MEMS组合导航系统。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:07+08:00"
+      "published_in": []
     },
     "ad96567f748d": {
       "id": "ad96567f748d",
@@ -1423,10 +1167,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYU0lOSERVUkRIdi0xZmtkR2NCLVUzekpNVVBBT2VpRjI1amZtbi1kZWJmYjZRYmdzWjZNMkVVazZtS1pEODRFa2xCRDFLcnRlZkFNTHR3?oc=5",
       "published_at": "2026-12-11T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "Arduino陀螺仪体感飞行小游戏，腾讯新闻报道。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:01+08:00"
+      "published_in": []
     },
     "54e25ca1e674": {
       "id": "54e25ca1e674",
@@ -1436,10 +1177,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nWURGNmZWZTU4N3NjbHpqelhPX1NTUUtwaUdtNkVZTGlyb2V3eFduQmlRcDF1ODhKVi1CQUx6dzhtaXlGSVlnWk52V3d1cldxMFNLS0Jn?oc=5",
       "published_at": "2026-12-11T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "陀螺仪体感操控小飞机太空射击游戏，来源为QQ News。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:02+08:00"
+      "published_in": []
     },
     "851507dfdd12": {
       "id": "851507dfdd12",
@@ -1499,10 +1237,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03S3BXTDFJZXRjQUpFeE0tY0tiMVpQeU1kdFRBVUxGSVM5cmd4WGxGS2R6Y0JMZExCMko1V2VuMEEtRmhTMDBOUk81MWNmcmZhbHNSX1JDLWNBZkVYaU1NeUp3c3hFTF85aUE?oc=5",
       "published_at": "2026-12-08T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "手机新浪网发布2026年12月触控实测榜单，对比红魔12Pro+与iQOO16的跟手表现，并附FAQ。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:16+08:00"
+      "published_in": []
     },
     "d0f8c9638b94": {
       "id": "d0f8c9638b94",
@@ -1522,10 +1257,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TaG5kNUVNNnR4a29rUWpZODFrWUo4cHdOYWREWFFhX1hhS1owWFhRQkQ4dEJ2YTRwSEhfQTQ0RDhnaF9UZjhjWmN6NUhtNUNHQk93MnpOUjlqeEhBX2F3?oc=5",
       "published_at": "2026-12-12T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "新浪网发布2026年游戏手机选购实测内容，对比红魔与iQOO，称两者相差5毫秒，并附FAQ。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:58+08:00"
+      "published_in": []
     },
     "01d3dab09fc2": {
       "id": "01d3dab09fc2",
@@ -1735,10 +1467,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yTmVQMGM5cTVqZWVNUEIxQUNZa0N0TTJZS01pcTFaYkVKR0pvSndLUzVreS1WUV9HSnhCVXl0cmlqR2xMUlJTdUpkWWs?oc=5",
       "published_at": "2026-12-11T11:50:47+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "凤凰网报道，爱普生陀螺仪被用于提升撤步跳投的稳定性。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:05+08:00"
+      "published_in": []
     },
     "128f538b7944": {
       "id": "128f538b7944",
@@ -1788,10 +1517,7 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmltUnJaRFNIN0JFZklhSE5USFBQNWRmYm1DSEZQLTFoeWxDQlhWOVdsYWxpdnNLNERrYVY3eko4a0JzV2wydmxkbU9Xbm5QTExXQm5CZ1JSdlRzZWM3eU1IenFuUk80YTRiU3pmWFRmY1ZQaFVkZ2ROUEUxUlBwZF93QmhMNFFncDFzelhuYTNXMkdKRldFbDkyVG5lMGZ1?oc=5",
       "published_at": "2026-12-07T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "Fortune Business Insights发布惯性测量单元市场规模、份额及增长报告，覆盖至2034年。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:17+08:00"
+      "published_in": []
     },
     "8af534e327b8": {
       "id": "8af534e327b8",
@@ -1824,10 +1550,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xOWpyb01PQ1JxdmhzUlVqLUdvQkh1UVJ3dmJNVlcwbnVaVHhWbWRSWE5SSHVuOXNYWjlUZkZLYlhJdGp6VUZFUlo5QkozRXM3MlMw?oc=5",
       "published_at": "2026-12-10T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "天箭惯性在中国航展发布硅光陀螺仪和MEMS组合导航系统。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:08+08:00"
+      "published_in": []
     },
     "60c3c2b272e5": {
       "id": "60c3c2b272e5",
@@ -1837,10 +1560,7 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52SDlCWHVhZGxqb081VUJocFhWejl4Tm9JdzFjMldBMXFMNjY4Ukg3V1QtSVJMM3MxUDZTVXJ2VjJZLUlZaXlqWGlvQk10LVBoRFd4SUsyX1Y1UVhQT1hfQU1kZUdVUU02eVNiZDBB?oc=5",
       "published_at": "2026-12-10T18:52:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "边界智控亮相第十六届中国航展，展示护航飞行安全的“最强大脑”。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:06+08:00"
+      "published_in": []
     },
     "b85e48b24ce8": {
       "id": "b85e48b24ce8",
@@ -1850,10 +1570,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qSjF3WkZlYjlHVjNVdmZwRmdfUmMtMzV5bkZ6TEJmb0ZpbEdtRy1FeGdHUUFvSWZWMjBJV2RUVG1OdzJHN2xhZ3hRLUhJNVJhUlZRZ3hn?oc=5",
       "published_at": "2026-12-09T22:03:20+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "天箭惯性在珠海航展发布两款导航新品。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:13+08:00"
+      "published_in": []
     },
     "4e4e8f822282": {
       "id": "4e4e8f822282",
@@ -1943,10 +1660,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kQ1VuaEZJLXBVa0k4bVRic3pJTTlLeV9NV2xraTB3US1wSHJETldCLWh5c3I3NldvQi0zT0NxQlZSdFVESXJ4VGFzQTRRXy1WT2ZDbndrSWVnMEs1SEgwcFlKLUlfQThuV1U5LQ?oc=5",
       "published_at": "2026-12-11T13:49:56+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "天箭惯性在珠海航展发布“先进传感+导航探测”综合解决方案。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:04+08:00"
+      "published_in": []
     },
     "5b8169da55b6": {
       "id": "5b8169da55b6",
@@ -2016,10 +1730,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QbWhFUUp6ZUFKRk1CQlJBNkljMzYzMnd0SGpCTmEwNm83b011dnB5blowdGU2ZUptQzYxUWotdVd2NEVqTWUtQjdCZEQ?oc=5",
       "published_at": "2026-12-10T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "比亚迪半导体推出第二代偏航率传感器。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:09+08:00"
+      "published_in": []
     },
     "ae5ba5a9c02b": {
       "id": "ae5ba5a9c02b",
@@ -2029,10 +1740,7 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DMlRPRXlLRXNvT18zcU1iZlNUT0tCak5tUTlqblF1c3B3SEVCamtOclVRWmZjS1hsMUJoWUFmaDR3anhXUTBnM0JGWnNwMFJHcFpvS3lFUXZUZ00?oc=5",
       "published_at": "2026-12-10T12:59:42+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "比亚迪发布六轴IMU，尺寸为19.6毫米，用于智能驾驶定位。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:11+08:00"
+      "published_in": []
     },
     "175c235f32aa": {
       "id": "175c235f32aa",
@@ -2092,10 +1800,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zam55LWtEOUFUTG5qUUpOZXE1a0ZYd24yNVh4SWFOWUprNXRyVVl3RzJ3dTZVYi14dDlDWkxMZ0VFSTlCQ3FlNmk4NDdoTkdWaTliTUs0SkM1Vl9zOEE?oc=5",
       "published_at": "2026-12-10T12:06:22+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "比亚迪半导体推出偏航率传感器，工作电流15mA，用于隧道场景智能驾驶。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:12+08:00"
+      "published_in": []
     },
     "8f62ff2c297f": {
       "id": "8f62ff2c297f",
@@ -2145,10 +1850,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55V0xDdFhWTmRMb2FXeERSeEdnWFR4a3dqeDJBRktMeXNHX3V0NU4tbW5EdnN0Y1pibnVpbmJtR0FzczdNdHVnOENGeHpmT1Uyd2Uw?oc=5",
       "published_at": "2026-12-09T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "凌思科技在中国航展发布MEMS单轴寻北仪。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:14+08:00"
+      "published_in": []
     },
     "79e1cd9304a3": {
       "id": "79e1cd9304a3",
@@ -2228,10 +1930,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1paXlPM0IyWm1FQ0I0a0dubERaSWF3NzhUX2xzMURGOXl1X2pULWVmcHRGMmNyWGdSV0tfX3pnanA2M2ZqNGpkUWFqX01BalVhcEVB?oc=5",
       "published_at": "2026-12-14T08:15:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "东南大学开发出基于机械差分架构的MEMS陀螺仪，显著提升环境鲁棒性。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:57+08:00"
+      "published_in": []
     },
     "cf99a75b9c1f": {
       "id": "cf99a75b9c1f",
@@ -2251,10 +1950,7 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zZlpFWUlSbWIxOXI4WDVybFZ6ZllfcWV0Nmh2QTZCVDdTNGdPRG9uTm02Uk9HT3BHc1FsSEpvNm5BRl84eFI1MUNPZVBOaVg5NERV?oc=5",
       "published_at": "2026-12-11T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "矽睿科技推出新一代高性能MEMS IMU产品QMI8660。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:03+08:00"
+      "published_in": []
     },
     "84add1da6eb3": {
       "id": "84add1da6eb3",
@@ -2264,10 +1960,7 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmltUnJaRFNIN0JFZklhSE5USFBQNWRmYm1DSEZQLTFoeWxDQlhWOVdsYWxpdnNLNERrYVY3eko4a0JzV2wydmxkbU9Xbm5QTExXQm5CZ1JSdlRzZWM3eU1IenFuUk80YTRiU3pmWFRmY1ZQaFVkZ2ROUEUxUlBwZF93QmhMNFFncDFzelhuYTNXMkdKRldFbDkyVG5lMGZ1?oc=5",
       "published_at": "2026-12-07T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:39+08:00",
-      "published_in": [],
-      "summary_ai": "Fortune Business Insights发布惯性测量单元市场规模、份额及增长报告，覆盖至2034年。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:17+08:00"
+      "published_in": []
     },
     "ebed6e14c029": {
       "id": "ebed6e14c029",
@@ -2637,10 +2330,7 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVmsyUm4wZDRHY3Q3SWdYQWdVMVhucTlrLV9scUlGY1hqdUlnYjZkMG5LZkNJRVVyM29HWHNIempJRWRoRnNieDZHbFcwajU2Qm9FVzFRMnc1aVg5T2dvY19EaDkwcDNnS1J5Q0Fqd0xBRXN1U2NxVkc2OWhybkxBZFBmSXd4dFlidVV1QWZEcTVOQzJjNHpvbkFzX0JfUi1KMkJWLXZESkZTTnRDRkZWSnpweXBtcF96QU5iRjBuRUd4WjJpSkIzMkttc3E2SVRXNTlUTGZRbzdUUW41QmR1SnZTVnBWdTJ2SlVLStIB8gFBVV95cUxQU3lpcFdxMnY2N3VLbzd6emJ5b1Z4bFBWTm9fRzdSZE1HNW8wRG1NOEY5UzJTNzhJaE1PZ2d2ZFhnTWd5VkRfVXVtWENydFkxRmxDakM2bC1mbmZpZ3RmdWlndlo5MDg1VmRhQVVRZXZiMU01dkVVRkEyNFVtUU15UzlQT2Jpc0VwZXpEdnEyeDFncjZab2tHM1BMZ1JsMlJIcjJ1RjRmek1rR3Q1THoyRlF5YVNYU3lka0E4ZVowSGQ4X3BSTUVoZ3F5cndTNS1jamFRRTNXYU5kUHNITERoUTJLVktVTnBFVUVGM01Ib1I0Zw?oc=5",
       "published_at": "2026-12-10T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:40+08:00",
-      "published_in": [],
-      "summary_ai": "IonQ与霍尼韦尔航空航天扩大量子惯性导航合作，面向GPS拒止环境下的航空与国防任务。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:10+08:00"
+      "published_in": []
     },
     "a5a4b87db809": {
       "id": "a5a4b87db809",
@@ -2690,10 +2380,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFF6clFROS10M1NVOTU4cUxnRy0tM181VmNZeEhkbzk3dmo4SW9JZC01MVlNY1NKVTA4M016eWxSUXFxRzVfR0xJMXQyeWRhZUNUeXV0dV95cmRyZ3lsMzFUNHEzbWxPakdxcjdTcFppaHAweWdVVExYVGV5S242aC1KMzczbjJUTGgwbDMtNkxvdlExeEhGdnlUNy1aZVhQejN6dGRHeF9SRFhHWENN?oc=5",
       "published_at": "2026-12-09T13:38:00+08:00",
       "fetched_at": "2026-12-26T17:12:40+08:00",
-      "published_in": [],
-      "summary_ai": "Unmanned Systems Technology报道，在GNSS中断期间可免费使用惯性导航与航位推算。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:15+08:00"
+      "published_in": []
     },
     "9d1b4a3aedf7": {
       "id": "9d1b4a3aedf7",
@@ -2703,10 +2390,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVGhOWGhLVFJzVzVBNXhOdUxNbV9zcS0tSGU5TGthY2dBMjJpbG9IOHFEUDVmMzl2eW5sT0tpZmw4ZHBFNG5reTNteGxjQVR1X2MwTUhnbWMycXpmM3poY3FfN2R4RmJFeHdvNWsyNzN1UjNvdGdZWTF1QXRoUnN2TVNxV21GaDV4UmQwQ240dm0td2Y1amozdXlUN0pyZjdaQkdCZ1d1ckZrLUxsUlVrNg?oc=5",
       "published_at": "2026-12-11T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:40+08:00",
-      "published_in": [],
-      "summary_ai": "IonQ与霍尼韦尔航空航天扩大合作，推进量子导航技术。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:03+08:00"
+      "published_in": []
     },
     "88ec39c0c334": {
       "id": "88ec39c0c334",
@@ -2992,10 +2676,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN21uQ1IzbldSbnM1Ykt2aTZyV1V0NXZ3THhuQ1ZSSE1IOFFiNXF4S0pzSjd4OGtyN3d1dnNBYnItRks0RElMUWlMaEhrU3RnLTA4VndROHV6YzBPMDhwbXY5ZUhWVXJ4MnVXOE42TjNvcF9yLWFoX0V5RDh2dGg5MzhORzNQY3prN0lXMFdwZVlTYzByQTJQNWlHRXVURzVKdnY5RDh2cTF4bktrOS1Fem1CMk1HNVIwbHY3Q1FR?oc=5",
       "published_at": "2026-12-15T19:44:30+08:00",
       "fetched_at": "2026-12-26T17:12:40+08:00",
-      "published_in": [],
-      "summary_ai": "Xsens在Unmanned Systems Technology的问答中介绍惯性传感与传感器融合如何提升无人机性能。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:54+08:00"
+      "published_in": []
     },
     "a0cdd173d989": {
       "id": "a0cdd173d989",
@@ -3155,10 +2836,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pcWZEb012am5qUlhHTzU2SkRHX3VjWlFYZ2dsS1JxRk50TmVNZmhkSWxmZVpjY1JBV3R5T2NSQXY5UTYwQW53TzNILUFqejNiVUU3ZG96NDhNdGlKNjdv?oc=5",
       "published_at": "2026-12-07T16:00:00+08:00",
       "fetched_at": "2026-12-26T17:12:40+08:00",
-      "published_in": [],
-      "summary_ai": "《自然》报道一种三层双质量MEMS陀螺仪，采用全可动机械差分架构，以提升环境鲁棒性。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:18:19+08:00"
+      "published_in": []
     },
     "7febe4e7802b": {
       "id": "7febe4e7802b",
@@ -3722,175 +3400,32 @@
       "published_at": "2025-07-23T11:50:00+08:00",
       "fetched_at": "2026-12-26T17:12:41+08:00",
       "published_in": []
-    },
-    "a5bb2f433f67": {
-      "id": "a5bb2f433f67",
-      "source_id": "gnews-cn-guandao",
-      "title": "东风-41为何不靠北斗导航，惯性加星光成核武“核心保障” - QQ News",
-      "summary": "东风-41为何不靠北斗导航，惯性加星光成核武“核心保障” QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VVnFJNWhKRHlrLTJueGZ4dF9XaVVqQWpiVUVVZW9KWV9FczhHYTk3UTdVWlpleUFZWFZvcE9Kc3BzT1k1OWFHd21aTVVJd1ZUT1Ffb0hn?oc=5",
-      "published_at": "2026-02-27T16:00:00+08:00",
-      "fetched_at": "2026-12-26T17:17:49+08:00",
-      "published_in": []
-    },
-    "36b99d5e09b1": {
-      "id": "36b99d5e09b1",
-      "source_id": "gnews-cn-guandao",
-      "title": "陆元九：“100分才及格” - 国家国防科技工业局",
-      "summary": "陆元九：“100分才及格” 国家国防科技工业局",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LWUZTQ1lGZmdYYlI5OTltLURtWkhKVzJCX1g2bUFnRDhLaEViU1pNNWN1ZnlWaER3NGNnUnpMZS1EbXhGSnNuT0l5b1A1eUFFUzZpdnMyc3o2OGtCMmx0QmVJbUNqbmRXQkZ5Qlh1b19SRUY2M0Mybg?oc=5",
-      "published_at": "2022-04-14T15:00:00+08:00",
-      "fetched_at": "2026-12-26T17:17:49+08:00",
-      "published_in": []
-    },
-    "55c0b6348a60": {
-      "id": "55c0b6348a60",
-      "source_id": "gnews-cn-guandao",
-      "title": "立得空间CEO郭晟：天空地智能测绘技术赋能自动驾驶 - 凤凰网财经",
-      "summary": "立得空间CEO郭晟：天空地智能测绘技术赋能自动驾驶 凤凰网财经",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zVzVmay1Cdy1nbGp5T1R2Q2hxZk1kVVFsdFlXRVJqQjJtSHllZmxJM3B5OFJYRXNFVktzWFpaZjhPQUxXQ0NUbmxzdk1iYTJy?oc=5",
-      "published_at": "2024-03-19T15:00:00+08:00",
-      "fetched_at": "2026-12-26T17:17:49+08:00",
-      "published_in": []
-    },
-    "d1cb8e381cb7": {
-      "id": "d1cb8e381cb7",
-      "source_id": "gnews-cn-fog",
-      "title": "华航导控推出宇航级高性能MEMS陀螺仪，助力商业航天和卫星应用 - 电子工程专辑EE Times China",
-      "summary": "华航导控推出宇航级高性能MEMS陀螺仪，助力商业航天和卫星应用 电子工程专辑EE Times China",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6cDNfR2UxS2lBbVlZQmRXQktLUUlRb2dLYV9tUm1OanltN3JDVDlQT2ktOE5tTVIwVnRoRGo0ZkR3SjNxR3p1Z0J0NGgxUHdDeFFZ?oc=5",
-      "published_at": "2026-01-07T16:00:00+08:00",
-      "fetched_at": "2026-12-26T17:17:49+08:00",
-      "published_in": []
-    },
-    "78deac9381a0": {
-      "id": "78deac9381a0",
-      "source_id": "gnews-en-inertial",
-      "title": "Inertial Labs, a VIAVI Solutions Company, Accelerates Complex Alt-PNT and Guidance Systems Design with Programmable INS Development Platform - PR Newswire",
-      "summary": "Inertial Labs, a VIAVI Solutions Company, Accelerates Complex Alt-PNT and Guidance Systems Design with Programmable INS Development Platform PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQR01SbFkwdHhKUjl4REM0WUplZDN4REY3WDJiNml4RDFkcTh4YmNfOUJqV0FvU0hZanpRbHR4WWZUc1ZxQTFwUHlxYjlrMHJ3SlRZZGxxN3ZZaUxid1d3VUFfSEpoSWZMVVNrZ2lSMkM2bVZ0V2R3RVM0d2dXcm9BNThWbzZSR09qTUdNRTlvanAxeXNKVmg3cy1tLUFJcXRPeWI1bG43TV9EZEFQUGpSV1hzc1d0aVBOZHoxNG5qR21YQVJnQlpCM0VidG9QVFhXNDFSbk1WdktESlhHVnBzZUZ3Vkp5dUJsYlJkbmRUM3loMl9BcDhmUUF5dVFncHNVZi1KWkJWSlI1c09JSGI3NDEzSWtHc1otVnMtSmJxcw?oc=5",
-      "published_at": "2026-10-22T15:00:00+08:00",
-      "fetched_at": "2026-12-26T17:17:50+08:00",
-      "published_in": []
-    },
-    "e7fb896bb899": {
-      "id": "e7fb896bb899",
-      "source_id": "bing-cn-inertial",
-      "title": "陀螺仪最新报告【免费获取】",
-      "summary": "获取 【高精度MEMS陀螺仪专题分析】，可在感知芯视界首页对话框，回复“陀螺仪”免费下载。 本文要点 惯性导航系统应用于运动载体的位姿检测与导航控制。惯性导航不依赖于外部信息 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fwww.eet-china.com%2fmp%2fa295521.html&c=2531145576933962858&mkt=en-us",
-      "published_at": "2024-03-06T19:53:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
-    },
-    "f7db7844a193": {
-      "id": "f7db7844a193",
-      "source_id": "bing-cn-inertial",
-      "title": "天箭惯性IPO“终止” 公司主要产品为微型化动力调谐陀螺仪、光纤陀螺仪",
-      "summary": "智通财经APP获悉，12月25日，重庆天箭惯性科技股份有限公司(简称：“天箭惯性”)上交所科创板IPO审核状态变更为“终止”，原因系该公司及其保荐人撤回发行上市申请。 据招股书显示，天箭 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20231225A08KWR00&c=18345327498835206432&mkt=en-us",
-      "published_at": "2023-12-25T19:52:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
-    },
-    "a417da00c099": {
-      "id": "a417da00c099",
-      "source_id": "bing-cn-inertial",
-      "title": "拿下双奖！永嘉这支科研团队啃下惯导芯片 “卡脖子” 难题",
-      "summary": "在第十一届“创客中国”浙江赛区暨“浙江好项目”中小企业创新创业大赛全省总决赛中，来自永嘉麦腾智联科创园的浙江航芯国创科技有限公司斩获创业组二等奖、全省第三名，同时拿下“最具人气奖”。这份沉甸甸的荣誉，不只是一场科创赛事的高光时刻，更是一支顶尖科研团队扎根永嘉、瞄准工业级高精度惯导芯片“卡脖子”难题，走出一条县域科创突围之路的生动注脚。 推开航芯国创的惯性导航实验室，恒温隔振测试台静静运转，屏幕上跳 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fwww.sohu.com%2fa%2f1117629588_121123885&c=3150500175422789776&mkt=en-us",
-      "published_at": "2026-12-21T10:08:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": [],
-      "summary_ai": "浙江航芯国创科技有限公司在第十一届“创客中国”浙江赛区总决赛中获创业组二等奖、全省第三名及“最具人气奖”，团队聚焦工业级高精度惯导芯片“卡脖子”难题。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T17:17:52+08:00"
-    },
-    "7d49d65fbf7e": {
-      "id": "7d49d65fbf7e",
-      "source_id": "bing-cn-inertial",
-      "title": "中国飞行试验研究院发布光纤陀螺惯性测量单元及光纤捷联惯导项目招标公告",
-      "summary": "天眼查App显示，导语：2025年3月12日，中国飞行试验研究院发布“光纤陀螺惯性测量单元及光纤捷联惯导”项目招标公告，项目资金来自国拨资金，采购周期截至2025年12月31日，预计采购35套设备。",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fwww.donews.com%2fnews%2fdetail%2f4%2f4809822.html&c=6827943701074165088&mkt=en-us",
-      "published_at": "2025-03-12T01:00:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
-    },
-    "9c466efeeae5": {
-      "id": "9c466efeeae5",
-      "source_id": "bing-cn-inertial",
-      "title": "天陆海导航完成近亿元A轮融资",
-      "summary": "本轮融资由金时智启未来基金独家投资。 近日，天陆海（四川）导航智能设备有限公司及其深圳子公司（简称“天陆海导航”）宣布成功完成近亿元A轮融资。本轮融资由金时智启未来基金独家 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2025-07-24%2fdoc-infhprwz2985776.shtml&c=10812415903560634780&mkt=en-us",
-      "published_at": "2025-07-24T10:54:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
-    },
-    "3e3158ac28d6": {
-      "id": "3e3158ac28d6",
-      "source_id": "bing-cn-inertial",
-      "title": "可回收火箭精确着陆的核心：光纤惯导技术原理与工程实践",
-      "summary": "可回收火箭喊了这么多年，猎鹰9一回收成功，大家的目光全盯在发动机节流、栅格舵这些显眼包上。可等我自己真去接触复用火箭的导航方案时才发现，真正决定射程内能不能“稳住落点”的 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fwww.csdn.net%2fdetail%2fwebblog_19352455%2f155933&c=12892528046627962170&mkt=en-us",
-      "published_at": "2026-11-16T20:32:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
-    },
-    "ae10d690899e": {
-      "id": "ae10d690899e",
-      "source_id": "bing-cn-inertial",
-      "title": "天陆海导航完成近亿元A轮融资，金时智启未来基金独家投资",
-      "summary": "投资界（ID：pedaily2012）7月23日消息，天陆海（四川）导航智能设备有限公司及其深圳子公司（以下简称“天陆海导航”）宣布成功完成近亿元A轮融资。本轮融资由金时智启未来基金独 家投资 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fnews.pedaily.cn%2f202507%2f552713.shtml&c=11886719554710282066&mkt=en-us",
-      "published_at": "2025-07-23T15:43:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
-    },
-    "2d0ac1dc36b8": {
-      "id": "2d0ac1dc36b8",
-      "source_id": "bing-cn-inertial",
-      "title": "记王巍研究员：从航天梦想到现实",
-      "summary": "王巍同志（左一）正在给王礼恒、陆元九、梁思礼、庄逢甘等院士和专家介绍光纤陀螺及其惯导系统技术研究情况。 王巍同志在“2010年惯性技术与导航国际学术交流会”上担任大会秘书长并 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fnews.sciencenet.cn%2fhtmlnews%2f2012%2f4%2f262755.shtm&c=1090522119015592343&mkt=en-us",
-      "published_at": "2012-04-16T09:46:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
-    },
-    "365f8e778b1c": {
-      "id": "365f8e778b1c",
-      "source_id": "bing-cn-inertial",
-      "title": "天陆海导航完成近亿元A轮融资",
-      "summary": "天陆海导航是一家垂直集成了光纤器件、高精度光纤陀螺仪、光纤混合惯导、MEMS惯导、惯性测量单元、光纤惯导及光纤组合导航定位产品的全链条企业。核心产品已形成强大矩阵，服务于商用 ...",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f863f3cfd4b749ec01490a5c75048&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20250723A03V5700&c=16383164525356298284&mkt=en-us",
-      "published_at": "2025-07-23T11:50:00+08:00",
-      "fetched_at": "2026-12-26T17:17:51+08:00",
-      "published_in": []
     }
   },
   "issues": [
     {
       "issue_id": "D2026-12-26",
       "kind": "daily",
-      "as_of": "2026-12-26T17:18:19+08:00",
+      "as_of": "2026-12-26T17:22:00+08:00",
       "title": "惯性导航产业情报日报 · 2026-12-26",
-      "period_label": "2026-12-25 17:18 ~ 2026-12-26 17:18",
-      "generated_at": "2026-12-26T17:18:19+08:00",
-      "selected": 4,
-      "md": "/home/runner/work/inertial_news/inertial_news/reports/daily/D2026-12-26.md",
-      "html": "/home/runner/work/inertial_news/inertial_news/reports/daily/D2026-12-26.html",
-      "fragment": "<header class=\"hero\">\n<p class=\"kicker\">INERTIAL NAVIGATION INTELLIGENCE · DAILY</p>\n<h1>惯性导航产业情报日报 · 2026-12-26</h1>\n<div class=\"meta-line\">\n<span>期号 D2026-12-26</span>\n<span>覆盖 2026-12-25 17:18 ~ 2026-12-26 17:18</span>\n<span>生成 2026-12-26 17:18</span>\n</div>\n<div class=\"hero-actions\"><button type=\"button\" class=\"dir-btn\" data-directory>企业名录 · 100 家 →</button></div>\n</header>\n<section class=\"stats\"><div class=\"stat\"><b>8</b><span>窗口内条目</span></div><div class=\"stat\"><b>4</b><span>去重后事件</span></div><div class=\"stat\"><b>4</b><span>入选条目</span></div><div class=\"stat\"><b>1</b><span>C 级剔除</span></div></section>\n<section class=\"block\"><h2>今日要闻<span class=\"hint\">S / A 级</span></h2>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>1. 北辰惯导发布新一代战术级MEMS IMU，零偏稳定性提升至0.5°/h</h3>\n</div>\n<p class=\"summary\">北辰惯导发布新一代战术级MEMS惯性测量单元，零偏稳定性由0.8°/h提升至0.5°/h，计划2027年一季度批量交付。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"beichen\">北辰惯导 · 企业详情 →</button>\n<span>公开时间 2026-12-26 09:10</span>\n<span>优先级 16 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>北辰惯导官网（示例占位）（官方）<span class=\"demo-badge\">示例占位</span></div>\n<div class=\"src\"><span class=\"src-label\">佐证来源</span>惯导产业观察（示例占位）（行业媒体）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>2. 澜川微系统3亿元B轮融资落地，资金投向光纤陀螺产能建设</h3>\n</div>\n<p class=\"summary\">澜川微系统完成3亿元B轮融资交割，资金主要用于光纤陀螺产线扩产及下一代惯性器件研发。</p>\n<div class=\"meta\">\n<span class=\"chip\">融资并购</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"lanchuan\">澜川微系统 · 企业详情 →</button>\n<span>公开时间 2026-12-25 20:05</span>\n<span>优先级 16 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>惯导产业观察（示例占位）（行业媒体）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n</section>\n<section class=\"block\"><h2>其他重要动态<span class=\"hint\">B 级</span></h2>\n<p class=\"group-title\">产品与技术</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>3. 云枢智航发布搭载国产MEMS惯导的配送无人机方案</h3>\n</div>\n<p class=\"summary\">云枢智航发布面向城市配送场景的无人机方案，集成国产MEMS惯导与视觉定位，提升抗卫星信号拒止能力。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"yunshu\">云枢智航 · 企业详情 →</button>\n<span>公开时间 2026-12-26 08:30</span>\n<span>优先级 8 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>科技速览（示例占位）（综合媒体）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n<p class=\"group-title\">其他动态</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>4. 萨姆-2防空导弹的陀螺仪。 印度人仿制这种都困难，还妄想着逆向仿制霹雳-15空对空导弹。 ​​​​ - 新浪网</h3>\n</div>\n<p class=\"summary\">新浪网称，印度仿制萨姆-2防空导弹的陀螺仪都困难，却妄图逆向仿制霹雳-15空对空导弹。</p>\n<div class=\"meta\">\n<span class=\"chip\">其他</span>\n<span>公开时间 2026-12-26 14:19</span>\n<span>优先级 8 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LaG45MzVYNkkyZ21HbWkwU3lNSk8wQVBwM3FUOHRKVWx3SEJ2YkRaSlZrRGRuTVFCcUx4QWF2eXJrTzVlRUNNU0tjcmNNMzRabWpHZXUwNEhHRFd6UnhTLWZUaw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\">Google News RSS · 光纤陀螺（新闻聚合）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>本期统计</h2><ul class=\"plain\">\n<li>窗口内候选条目：8 条</li>\n<li>领域相关条目：5 条</li>\n<li>去重后事件：4 起</li>\n<li>入选条目：4 条（S 级 0 / A 级 2 / B 级 2）</li>\n<li>仅命中相邻领域词，无惯性导航核心词：1 条</li>\n<li>领域无关：1 条</li>\n<li>C 级（来源级别或影响不足）：1 条</li>\n</ul></section>\n<footer class=\"block footer\"><h2>来源与免责声明</h2>\n<p><strong>本期引用来源：</strong>北辰惯导官网（示例占位）（官方）、惯导产业观察（示例占位）（行业媒体）、Google News RSS · 光纤陀螺（新闻聚合）、科技速览（示例占位）（综合媒体）</p>\n<p><strong>内容原则：</strong>仅呈现事实摘要并附原文链接，不全文转载、不摘编受版权保护内容；全部来源均来自白名单内合法公开渠道。</p>\n<p><strong>未入选说明：</strong>C 级条目 1 条（来源级别或影响不足，含自媒体线索，仅作备查，不进入聚类与佐证）。</p>\n<p><strong>免责声明：</strong>本报告内容基于合法公开渠道获取的信息整理，仅供参考，不构成任何投资、采购或技术决策建议。信息以原始来源为准，本产品不对其准确性、完整性与时效性作明示或默示保证。如来源方或权利人对内容有异议，请联系我们及时处理。</p>\n</footer>"
+      "period_label": "2026-12-25 17:22 ~ 2026-12-26 17:22",
+      "generated_at": "2026-12-26T17:19:45+08:00",
+      "selected": 1,
+      "md": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\daily\\D2026-12-26.md",
+      "html": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\daily\\D2026-12-26.html",
+      "fragment": "<header class=\"hero\">\n<p class=\"kicker\">INERTIAL NAVIGATION INTELLIGENCE · DAILY</p>\n<h1>惯性导航产业情报日报 · 2026-12-26</h1>\n<div class=\"meta-line\">\n<span>期号 D2026-12-26</span>\n<span>覆盖 2026-12-25 17:22 ~ 2026-12-26 17:22</span>\n<span>生成 2026-12-26 17:19</span>\n</div>\n<div class=\"hero-actions\"><button type=\"button\" class=\"dir-btn\" data-directory>企业名录 · 100 家 →</button></div>\n</header>\n<section class=\"stats\"><div class=\"stat\"><b>1</b><span>窗口内条目</span></div><div class=\"stat\"><b>1</b><span>去重后事件</span></div><div class=\"stat\"><b>1</b><span>入选条目</span></div><div class=\"stat\"><b>0</b><span>C 级剔除</span></div></section>\n<section class=\"block\"><h2>今日要闻<span class=\"hint\">S / A 级</span></h2>\n<p class=\"empty\">本期无达到 S / A 级的要闻。</p>\n</section>\n<section class=\"block\"><h2>其他重要动态<span class=\"hint\">B 级</span></h2>\n<p class=\"group-title\">其他动态</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>1. 萨姆-2防空导弹的陀螺仪。 印度人仿制这种都困难，还妄想着逆向仿制霹雳-15空对空导弹。 ​​​​ - 新浪网</h3>\n</div>\n<p class=\"summary\">新浪网称，印度仿制萨姆-2防空导弹的陀螺仪都困难，却妄图逆向仿制霹雳-15空对空导弹。</p>\n<div class=\"meta\">\n<span class=\"chip\">其他</span>\n<span>公开时间 2026-12-26 14:19</span>\n<span>优先级 8 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LaG45MzVYNkkyZ21HbWkwU3lNSk8wQVBwM3FUOHRKVWx3SEJ2YkRaSlZrRGRuTVFCcUx4QWF2eXJrTzVlRUNNU0tjcmNNMzRabWpHZXUwNEhHRFd6UnhTLWZUaw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\">Google News RSS · 光纤陀螺（新闻聚合）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>本期统计</h2><ul class=\"plain\">\n<li>窗口内候选条目：1 条</li>\n<li>领域相关条目：1 条</li>\n<li>去重后事件：1 起</li>\n<li>入选条目：1 条（S 级 0 / A 级 0 / B 级 1）</li>\n</ul></section>\n<footer class=\"block footer\"><h2>来源与免责声明</h2>\n<p><strong>本期引用来源：</strong>Google News RSS · 光纤陀螺（新闻聚合）</p>\n<p><strong>内容原则：</strong>仅呈现事实摘要并附原文链接，不全文转载、不摘编受版权保护内容；全部来源均来自白名单内合法公开渠道。</p>\n<p><strong>免责声明：</strong>本报告内容基于合法公开渠道获取的信息整理，仅供参考，不构成任何投资、采购或技术决策建议。信息以原始来源为准，本产品不对其准确性、完整性与时效性作明示或默示保证。如来源方或权利人对内容有异议，请联系我们及时处理。</p>\n</footer>"
     },
     {
       "issue_id": "W2026-W52",
       "kind": "weekly",
-      "as_of": "2026-12-26T17:18:19+08:00",
+      "as_of": "2026-12-26T17:22:00+08:00",
       "title": "惯性导航产业情报周报 · 2026 年第 52 周",
       "period_label": "2026-12-19 ~ 2026-12-26",
-      "generated_at": "2026-12-26T17:18:19+08:00",
-      "selected": 6,
-      "md": "/home/runner/work/inertial_news/inertial_news/reports/weekly/W2026-W52.md",
-      "html": "/home/runner/work/inertial_news/inertial_news/reports/weekly/W2026-W52.html",
-      "fragment": "<header class=\"hero\">\n<p class=\"kicker\">INERTIAL NAVIGATION INTELLIGENCE · WEEKLY</p>\n<h1>惯性导航产业情报周报 · 2026 年第 52 周</h1>\n<div class=\"meta-line\">\n<span>期号 W2026-W52</span>\n<span>覆盖 2026-12-19 ~ 2026-12-26</span>\n<span>生成 2026-12-26 17:18</span>\n</div>\n<div class=\"hero-actions\"><button type=\"button\" class=\"dir-btn\" data-directory>企业名录 · 100 家 →</button></div>\n</header>\n<section class=\"stats\"><div class=\"stat\"><b>29</b><span>窗口内条目</span></div><div class=\"stat\"><b>12</b><span>去重后事件</span></div><div class=\"stat\"><b>6</b><span>入选条目</span></div><div class=\"stat\"><b>6</b><span>日报已覆盖</span></div></section>\n<section class=\"block\"><h2>本周概览</h2>\n<p class=\"note\">本期（2026-12-19 ~ 2026-12-26）共扫描窗口内条目 29 条，领域相关 15 条，去重后 12 起事件；入选 6 条（S 级 1 / A 级 3 / B 级 2）。另有 6 起事件已由日报覆盖，未重复计入。</p></section>\n<section class=\"block\"><h2>重点事件回顾<span class=\"hint\">S / A 级</span></h2>\n<article class=\"entry t-S\">\n<div class=\"entry-top\">\n<span class=\"tier\">S 级</span>\n<h3>1. 工信部门发布智能传感器产业三年行动计划，明确惯性器件自主化目标</h3>\n</div>\n<p class=\"summary\">工信部门发布智能传感器产业三年行动计划，提出到2028年提升高精度惯性器件自主保障能力，重点支持MEMS陀螺、光纤陀螺及组合导航技术攻关。</p>\n<div class=\"meta\">\n<span class=\"chip\">政策</span>\n<span>公开时间 2026-12-23 10:00</span>\n<span>优先级 18 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>行业主管部门公开公告（示例占位）（监管部门）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>2. 澜川微系统推出微型光纤陀螺仪，体积缩小40%</h3>\n</div>\n<p class=\"summary\">澜川微系统发布新一代微型光纤陀螺仪，体积较上一代缩小40%，主要面向无人机与车载稳定平台。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"lanchuan\">澜川微系统 · 企业详情 →</button>\n<span>公开时间 2026-12-22 11:15</span>\n<span>优先级 14 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>惯导产业观察（示例占位）（行业媒体）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>3. 北辰惯导中标工程机械龙头企业惯导系统批量订单</h3>\n</div>\n<p class=\"summary\">北辰惯导中标某工程机械龙头企业惯导系统批量采购项目，将为挖掘机与矿卡机型提供姿态测量与定位产品。</p>\n<div class=\"meta\">\n<span class=\"chip\">订单合作</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"beichen\">北辰惯导 · 企业详情 →</button>\n<span>公开时间 2026-12-21 15:30</span>\n<span>优先级 14 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>北辰惯导官网（示例占位）（官方）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>4. 衡芯传感与云枢智航签署战略合作协议，惯导产品进入无人机供应链</h3>\n</div>\n<p class=\"summary\">衡芯传感与云枢智航签署战略合作协议，其MEMS惯导模组将进入云枢智航无人机供应体系，首批产品预计明年二季度交付。</p>\n<div class=\"meta\">\n<span class=\"chip\">订单合作</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"hengxin\">衡芯传感 · 企业详情 →</button>\n<span>公开时间 2026-12-24 15:00</span>\n<span>优先级 13 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>惯导产业观察（示例占位）（行业媒体）<span class=\"demo-badge\">示例占位</span></div>\n<div class=\"src\"><span class=\"src-label\">佐证来源</span>科技速览（示例占位）（综合媒体）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n</section>\n<section class=\"block\"><h2>分类板块<span class=\"hint\">B 级动态</span></h2>\n<p class=\"group-title\">公司动态</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>5. 衡芯传感前三季度营收同比增长35%，惯导业务收入占比提升至42%</h3>\n</div>\n<p class=\"summary\">衡芯传感披露前三季度经营数据，营收同比增长35%，惯性导航相关业务收入占比提升至42%。</p>\n<div class=\"meta\">\n<span class=\"chip\">业绩人事</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"hengxin\">衡芯传感 · 企业详情 →</button>\n<span>公开时间 2026-12-22 09:30</span>\n<span>优先级 10 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span>传感财经（示例占位）（财经媒体）<span class=\"demo-badge\">示例占位</span></div>\n</article>\n<p class=\"group-title\">产品与技术</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>6. 昆腾X实验室推出无电极全光学陀螺仪设计，用于不依赖GPS的导航 - Moomoo</h3>\n</div>\n<p class=\"summary\">昆腾X实验室推出无电极全光学陀螺仪设计，用于不依赖GPS的导航。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<span>公开时间 2026-12-24 21:00</span>\n<span>优先级 10 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEFCc1VoZkZmY05kejdFQ2VGaC1Wa3pnd2ZDaXVJLUdhM0ZpNGpzbzdNdzRoVlBUcEc4NWo0RGRHdGwtV0VWZnJBQ1NrX1NKcjl3RTQ1TzVsaGYtMXNXVFh3aVRQY0Q5aTJHeGhScENiYUhLandWSU9xZVdIUmtZZjNsOUstZEpPRUhSanpialJOUV85QVVLWDFrWG84MW5EVjZjNG1lWlNCUUl0NjBCV2E4anBrZ2tMQVE?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\">Google News RSS · 光纤陀螺（新闻聚合）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>趋势观察</h2><ul class=\"plain\">\n<li>事件类型分布（共 6 起）：产品发布 2 起、订单合作 2 起、业绩人事 1 起、政策 1 起。</li>\n<li>活跃主体：衡芯传感（2 起）、澜川微系统（1 起）、北辰惯导（1 起）。</li>\n<li>去重与覆盖：窗口内去重后共 12 起事件；6 起已由日报发布未重复计入；7 条 C 级条目（含自媒体线索）未入选。</li>\n</ul></section>\n<section class=\"block\"><h2>下周关注提示</h2><p class=\"empty\">暂无公开确定事项（可由编辑人工补充）。</p></section>\n<footer class=\"block footer\"><h2>来源与免责声明</h2>\n<p><strong>本期引用来源：</strong>行业主管部门公开公告（示例占位）（监管部门）、惯导产业观察（示例占位）（行业媒体）、北辰惯导官网（示例占位）（官方）、科技速览（示例占位）（综合媒体）、Google News RSS · 光纤陀螺（新闻聚合）、传感财经（示例占位）（财经媒体）</p>\n<p><strong>内容原则：</strong>仅呈现事实摘要并附原文链接，不全文转载、不摘编受版权保护内容；全部来源均来自白名单内合法公开渠道。</p>\n<p><strong>未入选说明：</strong>C 级条目 7 条（来源级别或影响不足，含自媒体线索，仅作备查，不进入聚类与佐证）。</p>\n<p><strong>免责声明：</strong>本报告内容基于合法公开渠道获取的信息整理，仅供参考，不构成任何投资、采购或技术决策建议。信息以原始来源为准，本产品不对其准确性、完整性与时效性作明示或默示保证。如来源方或权利人对内容有异议，请联系我们及时处理。</p>\n</footer>"
+      "generated_at": "2026-12-26T17:19:47+08:00",
+      "selected": 1,
+      "md": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\weekly\\W2026-W52.md",
+      "html": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\weekly\\W2026-W52.html",
+      "fragment": "<header class=\"hero\">\n<p class=\"kicker\">INERTIAL NAVIGATION INTELLIGENCE · WEEKLY</p>\n<h1>惯性导航产业情报周报 · 2026 年第 52 周</h1>\n<div class=\"meta-line\">\n<span>期号 W2026-W52</span>\n<span>覆盖 2026-12-19 ~ 2026-12-26</span>\n<span>生成 2026-12-26 17:19</span>\n</div>\n<div class=\"hero-actions\"><button type=\"button\" class=\"dir-btn\" data-directory>企业名录 · 100 家 →</button></div>\n</header>\n<section class=\"stats\"><div class=\"stat\"><b>12</b><span>窗口内条目</span></div><div class=\"stat\"><b>2</b><span>去重后事件</span></div><div class=\"stat\"><b>1</b><span>入选条目</span></div><div class=\"stat\"><b>1</b><span>日报已覆盖</span></div></section>\n<section class=\"block\"><h2>本周概览</h2>\n<p class=\"note\">本期（2026-12-19 ~ 2026-12-26）共扫描窗口内条目 12 条，领域相关 2 条，去重后 2 起事件；入选 1 条（S 级 0 / A 级 0 / B 级 1）。另有 1 起事件已由日报覆盖，未重复计入。</p></section>\n<section class=\"block\"><h2>重点事件回顾<span class=\"hint\">S / A 级</span></h2>\n<p class=\"empty\">本期无 S / A 级重点事件。</p>\n</section>\n<section class=\"block\"><h2>分类板块<span class=\"hint\">B 级动态</span></h2>\n<p class=\"group-title\">产品与技术</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>1. 昆腾X实验室推出无电极全光学陀螺仪设计，用于不依赖GPS的导航 - Moomoo</h3>\n</div>\n<p class=\"summary\">昆腾X实验室推出无电极全光学陀螺仪设计，用于不依赖GPS的导航。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<span>公开时间 2026-12-24 21:00</span>\n<span>优先级 10 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEFCc1VoZkZmY05kejdFQ2VGaC1Wa3pnd2ZDaXVJLUdhM0ZpNGpzbzdNdzRoVlBUcEc4NWo0RGRHdGwtV0VWZnJBQ1NrX1NKcjl3RTQ1TzVsaGYtMXNXVFh3aVRQY0Q5aTJHeGhScENiYUhLandWSU9xZVdIUmtZZjNsOUstZEpPRUhSanpialJOUV85QVVLWDFrWG84MW5EVjZjNG1lWlNCUUl0NjBCV2E4anBrZ2tMQVE?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\">Google News RSS · 光纤陀螺（新闻聚合）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>趋势观察</h2><ul class=\"plain\">\n<li>事件类型分布（共 1 起）：产品发布 1 起。</li>\n<li>去重与覆盖：窗口内去重后共 2 起事件；1 起已由日报发布未重复计入；5 条 C 级条目（含自媒体线索）未入选。</li>\n</ul></section>\n<section class=\"block\"><h2>下周关注提示</h2><p class=\"empty\">暂无公开确定事项（可由编辑人工补充）。</p></section>\n<footer class=\"block footer\"><h2>来源与免责声明</h2>\n<p><strong>本期引用来源：</strong>Google News RSS · 光纤陀螺（新闻聚合）</p>\n<p><strong>内容原则：</strong>仅呈现事实摘要并附原文链接，不全文转载、不摘编受版权保护内容；全部来源均来自白名单内合法公开渠道。</p>\n<p><strong>未入选说明：</strong>C 级条目 5 条（来源级别或影响不足，含自媒体线索，仅作备查，不进入聚类与佐证）。</p>\n<p><strong>免责声明：</strong>本报告内容基于合法公开渠道获取的信息整理，仅供参考，不构成任何投资、采购或技术决策建议。信息以原始来源为准，本产品不对其准确性、完整性与时效性作明示或默示保证。如来源方或权利人对内容有异议，请联系我们及时处理。</p>\n</footer>"
     }
   ]
 }

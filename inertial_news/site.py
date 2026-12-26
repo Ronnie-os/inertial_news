@@ -89,7 +89,7 @@ SITE_JS = """
   }
   function footerHtml() {
     return '<footer class="block footer">'
-      + '<p><strong>更新说明：</strong>本站由定时任务每周一抓取白名单内合法公开订阅源并重新生成；内容仅作事实摘要与原文链接，不全文转载。示例企业为虚构演示数据。</p>'
+      + '<p><strong>更新说明：</strong>本站由定时任务每周一抓取白名单内合法公开订阅源并重新生成；内容仅作事实摘要与原文链接，不全文转载。</p>'
       + '<p><strong>免责声明：</strong>' + esc(site.disclaimer || '') + '</p>'
       + '</footer>';
   }
@@ -99,7 +99,7 @@ SITE_JS = """
 
   function homeHtml() {
     var h = '<header class="hero"><p class="kicker">INERTIAL NAVIGATION INTELLIGENCE</p><h1>惯性导航产业情报监测</h1>';
-    h += '<div class="meta-line"><span>收录企业 ' + realKeys.length + ' 家（另附示例 ' + demoKeys.length + ' 家）</span>';
+    h += '<div class="meta-line"><span>收录企业 ' + realKeys.length + ' 家' + (demoKeys.length ? '（另附示例 ' + demoKeys.length + ' 家）' : '') + '</span>';
     h += '<span>期次记录 ' + issues.length + ' 条</span><span>仅基于白名单内合法公开渠道</span></div></header>';
     h += '<section class="block"><h2>最新报告</h2><div class="home-cards">';
     var d = latest('daily'), w = latest('weekly');

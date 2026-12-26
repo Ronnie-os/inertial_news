@@ -270,13 +270,15 @@ def render_company_index(profiles: list[dict], data: dict | None = None) -> str:
         "<h1>相关企业名录</h1>",
         '<div class="meta-line">',
         f"<span>国内外企业 {real_count} 家</span>",
-        f"<span>示例企业 {demo_count} 家</span>",
+        *([f"<span>示例企业 {demo_count} 家</span>"] if demo_count else []),
         "<span>按企业名称首字母 A–Z 排序</span>",
         "</div>",
         "</header>",
         '<section class="block"><div id="companyDirectory"><p class="empty">正在加载企业名录…</p></div></section>',
         '<footer class="block footer">'
-        f"<p><strong>资料说明：</strong>名录中 {real_count} 家国内外企业为公开资料整理的行业索引，仅作参考，最新情况以企业官方发布为准；末尾 {demo_count} 家为虚构演示企业。</p>"
+        f"<p><strong>资料说明：</strong>名录中 {real_count} 家国内外企业为公开资料整理的行业索引，仅作参考，最新情况以企业官方发布为准"
+        + (f"；末尾 {demo_count} 家为虚构演示企业。" if demo_count else "。")
+        + "</p>"
         f"<p><strong>免责声明：</strong>{esc(config.DISCLAIMER)}</p>"
         "</footer>",
     ]
