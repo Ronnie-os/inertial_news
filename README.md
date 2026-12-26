@@ -95,7 +95,7 @@ python -m inertial_news status
 启用步骤：
 1. 将 `inertial-news-monitor/` 作为仓库根目录推送到 GitHub。
 2. 仓库 Settings → Secrets and variables → Actions → New repository secret：新增 `DEEPSEEK_API_KEY`（不配置也能运行，只是跳过 AI 摘要）。
-3. Settings → Pages → Build and deployment → Source 选择 **GitHub Actions**。
+3. Settings → Pages → Build and deployment → Source 选择 **GitHub Actions**。注意：GitHub Pages 在免费账号下要求仓库为 **Public**；私有仓库时工作流会跳过 Pages 部署，报告仍会每周提交到 `reports/`。
 4. 在 Actions 页手动执行一次 `weekly-update` 验证；之后每周一自动运行。
 5. 在 `config/sources.json` 登记并启用真实公开 RSS/Atom 源（须通过 `check-sources`），否则 fetch 阶段全部跳过，不会产生新的真实内容。
 6. 访问 `https://<你的用户名>.github.io/<仓库名>/`：站点首页为 `reports/index.html`（最新日报、周报、企业名录与历史期次）。
