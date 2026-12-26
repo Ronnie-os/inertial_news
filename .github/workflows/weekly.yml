@@ -61,14 +61,21 @@ jobs:
             git push
           fi
 
+      # GitHub Pages 仅对公开仓库（或付费套餐）可用；私有仓库时跳过部署，报告仍会提交到 reports/
       - name: Configure Pages
+        if: ${{ !github.event.repository.private }}
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload site artifact
+        if: ${{ !github.event.repository.private }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: reports
 
       - name: Deploy to GitHub Pages
+        if: ${{ !github.event.repository.private }}
         id: deployment
         uses: actions/deploy-pages@v4
+
