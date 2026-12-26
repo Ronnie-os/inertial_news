@@ -87,6 +87,10 @@ python -m inertial_news status
 4. **版权**：报告仅输出摘要（≤280 字）与原文链接，不保存/转载全文；模板固定附内容原则与免责声明。
 5. **人工审核位**：`fetch` 仅把条目入库，进入日报前仍由规则筛选；正式发布前建议保留人工复核环节（`--as-of` 便于先出稿后审核）。
 
+## 页面跳转（单文件站点）
+
+`reports/index.html` 是一个内嵌全部内容的 hash 路由单文件站点：首页 `#/`、日报 `#/daily/<期号>`、周报 `#/weekly/<期号>`、企业名录 `#/companies`、企业详情 `#/company/<slug>`。顶部导航（首页 / 日报 / 周报 / 企业名录）、报告里的「企业名录」「企业详情」按钮、名录/详情间的往返链接都在这一个文件内切换，不依赖跨文件相对路径，在 GitHub Pages、本地 file:// 和单文件预览环境均可正常跳转；`reports/daily|weekly/*.html` 与 `reports/companies/*.html` 仍作为可直接访问的独立静态页保留（页面内返回链接指向 `../index.html` 的对应路由）。
+
 ## 每周自动更新（GitHub Actions + GitHub Pages）
 
 仓库已内置 `.github/workflows/weekly.yml`：每周一 UTC 00:00（北京时间 08:00）自动执行

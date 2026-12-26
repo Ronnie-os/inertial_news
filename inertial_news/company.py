@@ -143,7 +143,7 @@ def render_company_page(profile: dict, items: list[dict], sources: dict[str, dic
     name = profile["name"]
     related = related_items_for(profile, items, sources)
     body: list[str] = [
-        '<a class="backlink" href="index.html">← 返回企业名录</a>',
+        '<a class="backlink" href="../index.html#/companies">← 返回企业名录</a>',
         '<header class="hero company">',
         '<p class="kicker">COMPANY PROFILE</p>',
         f"<h1>{esc(name)}</h1>",
@@ -204,7 +204,7 @@ def render_company_page(profile: dict, items: list[dict], sources: dict[str, dic
                 meta += f" · {esc(e['type'])}"
             meta += f" · 公开时间 {esc(e['published_at'])}"
             issue_links = "".join(
-                f' · <a href="../{esc(issue_index[iid])}">见 {esc(iid)} 报告</a>'
+                f' · <a href="../index.html#/{"weekly/" if issue_index[iid].startswith("weekly") else "daily/"}{esc(iid)}">见 {esc(iid)} 报告</a>'
                 for iid in e.get("issues", []) if iid in issue_index
             )
             if e.get("demo"):
@@ -239,6 +239,7 @@ def render_company_index(profiles: list[dict], data: dict | None = None) -> str:
     real_count = sum(1 for p in profiles if not p.get("demo"))
     demo_count = len(profiles) - real_count
     body: list[str] = [
+        '<a class="backlink" href="../index.html">← 站点首页</a>',
         '<header class="hero">',
         '<p class="kicker">COMPANY DIRECTORY</p>',
         "<h1>相关企业名录</h1>",

@@ -281,6 +281,9 @@ body.modal-open{overflow:hidden}
 .dir-count{font-size:12.5px;color:var(--muted);margin:10px 0 0}
 .dir-demo-note{font-size:12px;color:var(--muted);margin:6px 0 0}
 .back-btn{border:none;background:#eef3f8;color:#1d4e75;border-radius:999px;padding:4px 12px;font-size:12.5px;cursor:pointer;font-family:inherit;margin-bottom:12px}
+.crumb{margin:0 0 12px;font-size:13px}
+.crumb a{color:var(--accent);text-decoration:none}
+.crumb a:hover{text-decoration:underline}
 .back-btn:hover{background:#e0ebf5}
 .en-name{margin:-2px 0 8px;font-size:12.5px;color:var(--muted);letter-spacing:.01em}
 @media (max-width:640px){.dir-grid{grid-template-columns:1fr}}
@@ -349,8 +352,8 @@ def render_company_modal(company_data: dict | None) -> str:
     )
 
 
-def render_html(rep: dict, company_slugs: dict[str, str] | None = None,
-                company_data: dict | None = None) -> str:
+def _build_report_body(rep: dict, company_slugs: dict[str, str] | None = None,
+                       company_data: dict | None = None) -> list[str]:
     st = rep["stats"]
     t = st["tiers"]
     body: list[str] = [
@@ -455,12 +458,24 @@ def render_html(rep: dict, company_slugs: dict[str, str] | None = None,
         body.append(f"<p><strong>未入选说明：</strong>C 级条目 {st['skipped_c']} 条（来源级别或影响不足，含自媒体线索，仅作备查，不进入聚类与佐证）。</p>")
     body.append(f"<p><strong>免责声明：</strong>{esc(config.DISCLAIMER)}</p>")
     body.append("</footer>")
+    return body
 
+
+def render_report_fragment(rep: dict, company_slugs: dict[str, str] | None = None,
+                           company_data: dict | None = None) -> str:
+    """报告正文 HTML 片段（供单文件站点 SPA 内嵌使用）。"""
+    return "\n".join(_build_report_body(rep, company_slugs, company_data))
+
+
+def render_html(rep: dict, company_slugs: dict[str, str] | None = None,
+                company_data: dict | None = None) -> str:
+    body = _build_report_body(rep, company_slugs, company_data)
+    crumb = '<nav class="crumb"><a href="../index.html">← 站点首页</a></nav>'
     return (
         "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
         f"<title>{esc(rep['title'])}</title>\n<style>{CSS}</style>\n</head>\n<body>\n"
-        '<main class="page">\n' + "\n".join(body) + "\n</main>\n"
+        '<main class="page">\n' + crumb + "\n" + "\n".join(body) + "\n</main>\n"
         + render_company_modal(company_data)
         + "</body>\n</html>\n"
     )

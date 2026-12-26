@@ -10,10 +10,7 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ],
-      "summary_ai": "北辰惯导发布新一代战术级MEMS惯性测量单元，零偏稳定性由0.8°/h提升至0.5°/h，计划2027年一季度批量交付。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:01+08:00"
+      ]
     },
     "5ed66677abdb": {
       "id": "5ed66677abdb",
@@ -25,10 +22,7 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ],
-      "summary_ai": "北辰惯导推出新一代战术级MEMS惯导产品，零偏稳定性达0.5°/h，较上一代提升约37%，将面向无人机与无人车客户供货。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:00+08:00"
+      ]
     },
     "4614ed9523e6": {
       "id": "4614ed9523e6",
@@ -40,10 +34,7 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ],
-      "summary_ai": "澜川微系统完成3亿元B轮融资，资金用于光纤陀螺产能扩建及高精度惯性器件研发。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:06+08:00"
+      ]
     },
     "0773f47d9269": {
       "id": "0773f47d9269",
@@ -55,10 +46,7 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ],
-      "summary_ai": "澜川微系统完成3亿元B轮融资交割，资金主要用于光纤陀螺产线扩产及下一代惯性器件研发。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:03+08:00"
+      ]
     },
     "d6bb94d65a68": {
       "id": "d6bb94d65a68",
@@ -70,10 +58,7 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ],
-      "summary_ai": "衡芯传感宣布其车规级MEMS加速度计通过AEC-Q100 Grade 1认证，具备进入智能驾驶惯导模组供应链的资质条件。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:08+08:00"
+      ]
     },
     "102fa491b5e8": {
       "id": "102fa491b5e8",
@@ -85,10 +70,7 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ],
-      "summary_ai": "衡芯传感宣布任命新任首席技术官，由其统筹MEMS陀螺仪与惯性测量单元的研发工作。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:07+08:00"
+      ]
     },
     "85508eb7f7a4": {
       "id": "85508eb7f7a4",
@@ -100,10 +82,7 @@
       "fetched_at": "2026-12-26T15:36:39+08:00",
       "published_in": [
         "D2026-12-26"
-      ],
-      "summary_ai": "云枢智航发布面向城市配送的无人机方案，集成国产MEMS惯导与视觉定位，提升抗卫星信号拒止能力。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:01+08:00"
+      ]
     },
     "8362bdb287db": {
       "id": "8362bdb287db",
@@ -113,10 +92,7 @@
       "url": "https://example.com/selfmedia/rumor-hengxin",
       "published_at": "2026-12-26T11:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "自媒体称衡芯传感近期获大额惯导系统订单，但未披露金额与来源，消息尚未获企业确认。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:50:58+08:00"
+      "published_in": []
     },
     "89892c13b43e": {
       "id": "89892c13b43e",
@@ -126,10 +102,7 @@
       "url": "https://example.com/fin/ev-launch",
       "published_at": "2026-12-26T07:50:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "某新能源车企发布新一代纯电车型，搭载更大容量电池组，CLTC综合续航突破1000公里。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:02+08:00"
+      "published_in": []
     },
     "81fccb1e2ee4": {
       "id": "81fccb1e2ee4",
@@ -139,10 +112,7 @@
       "url": "https://example.com/general/beidou-covering",
       "published_at": "2026-12-25T18:20:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "相关运营方宣布，北斗高精度定位服务已完成全国主要城市覆盖，面向共享出行与测绘场景开放。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:04+08:00"
+      "published_in": []
     },
     "264477d1c44d": {
       "id": "264477d1c44d",
@@ -152,10 +122,7 @@
       "url": "https://example.com/news/beichen-gnssins",
       "published_at": "2026-12-18T10:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "北辰惯导发布新一代GNSS/INS组合导航模块，支持RTK与惯导紧耦合，面向智能驾驶与机器人客户。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:14+08:00"
+      "published_in": []
     },
     "0b557efe20b2": {
       "id": "0b557efe20b2",
@@ -165,10 +132,7 @@
       "url": "https://example.com/media/hengxin-yunshu-coop",
       "published_at": "2026-12-24T15:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "衡芯传感与云枢智航签署战略合作协议，其MEMS惯导模组将进入云枢智航无人机供应体系，首批产品预计明年二季度交付。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:09+08:00"
+      "published_in": []
     },
     "2b2a30748c7e": {
       "id": "2b2a30748c7e",
@@ -178,10 +142,7 @@
       "url": "https://example.com/general/hengxin-yunshu",
       "published_at": "2026-12-24T18:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "衡芯传感与云枢智航达成合作，其MEMS惯导产品将用于云枢智航物流无人机机型，首批交付预计2027年二季度启动。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:08+08:00"
+      "published_in": []
     },
     "87162f298081": {
       "id": "87162f298081",
@@ -191,10 +152,7 @@
       "url": "https://example.com/policy/sensor-action-plan",
       "published_at": "2026-12-23T10:00:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "工信部门发布智能传感器产业三年行动计划，提出到2028年提升高精度惯性器件自主保障能力，重点支持MEMS陀螺、光纤陀螺及组合导航技术攻关。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:10+08:00"
+      "published_in": []
     },
     "8f019ab4b356": {
       "id": "8f019ab4b356",
@@ -204,10 +162,7 @@
       "url": "https://example.com/fin/hengxin-revenue",
       "published_at": "2026-12-22T09:30:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "衡芯传感披露前三季度经营数据，营收同比增长35%，惯性导航相关业务收入占比提升至42%。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:12+08:00"
+      "published_in": []
     },
     "aaa6ba2567f7": {
       "id": "aaa6ba2567f7",
@@ -217,10 +172,7 @@
       "url": "https://example.com/media/lanchuan-fog-mini",
       "published_at": "2026-12-22T11:15:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "澜川微系统发布新一代微型光纤陀螺仪，体积较上一代缩小40%，主要面向无人机与车载稳定平台。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:11+08:00"
+      "published_in": []
     },
     "9fb2cd1d4139": {
       "id": "9fb2cd1d4139",
@@ -230,30 +182,33 @@
       "url": "https://example.com/news/beichen-order",
       "published_at": "2026-12-21T15:30:00+08:00",
       "fetched_at": "2026-12-26T15:36:39+08:00",
-      "published_in": [],
-      "summary_ai": "北辰惯导中标某工程机械龙头企业惯导系统批量采购项目，将为挖掘机与矿卡机型提供姿态测量与定位产品。",
-      "ai_model": "deepseek-chat",
-      "ai_enriched_at": "2026-12-26T16:51:13+08:00"
+      "published_in": []
     }
   },
   "issues": [
     {
       "issue_id": "D2026-12-26",
       "kind": "daily",
-      "as_of": "2026-12-26T16:51:14+08:00",
-      "generated_at": "2026-12-26T16:51:14+08:00",
-      "selected": 3,
-      "md": "/home/runner/work/inertial_news/inertial_news/reports/daily/D2026-12-26.md",
-      "html": "/home/runner/work/inertial_news/inertial_news/reports/daily/D2026-12-26.html"
+      "as_of": "2026-12-26T12:00:00+08:00",
+      "title": "惯性导航产业情报日报 · 2026-12-26",
+      "period_label": "2026-12-25 12:00 ~ 2026-12-26 12:00",
+      "generated_at": "2026-12-26T17:00:05+08:00",
+      "selected": 5,
+      "md": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\daily\\D2026-12-26.md",
+      "html": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\daily\\D2026-12-26.html",
+      "fragment": "<header class=\"hero\">\n<p class=\"kicker\">INERTIAL NAVIGATION INTELLIGENCE · DAILY</p>\n<h1>惯性导航产业情报日报 · 2026-12-26</h1>\n<div class=\"meta-line\">\n<span>期号 D2026-12-26</span>\n<span>覆盖 2026-12-25 12:00 ~ 2026-12-26 12:00</span>\n<span>生成 2026-12-26 17:00</span>\n</div>\n<div class=\"hero-actions\"><button type=\"button\" class=\"dir-btn\" data-directory>企业名录 · 100 家 →</button></div>\n</header>\n<section class=\"stats\"><div class=\"stat\"><b>10</b><span>窗口内条目</span></div><div class=\"stat\"><b>5</b><span>去重后事件</span></div><div class=\"stat\"><b>5</b><span>入选条目</span></div><div class=\"stat\"><b>1</b><span>C 级剔除</span></div></section>\n<section class=\"block\"><h2>今日要闻<span class=\"hint\">S / A 级</span></h2>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>1. 北辰惯导发布新一代战术级MEMS IMU，零偏稳定性提升至0.5°/h</h3>\n</div>\n<p class=\"summary\">北辰惯导推出新一代战术级 MEMS 惯性测量单元，零偏稳定性由 0.8°/h 提升至 0.5°/h，计划 2027 年一季度批量交付。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"beichen\">北辰惯导 · 企业详情 →</button>\n<span>公开时间 2026-12-26 09:10</span>\n<span>优先级 16 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/news/beichen-imu-gen2\" target=\"_blank\" rel=\"noopener noreferrer\">北辰惯导官网（示例占位）（官方）</a></div>\n<div class=\"src\"><span class=\"src-label\">佐证来源</span><a href=\"https://example.com/media/beichen-imu-report\" target=\"_blank\" rel=\"noopener noreferrer\">惯导产业观察（示例占位）（行业媒体）</a></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>2. 澜川微系统3亿元B轮融资落地，资金投向光纤陀螺产能建设</h3>\n</div>\n<p class=\"summary\">澜川微系统 3 亿元 B 轮融资完成交割，募集资金主要用于光纤陀螺产线扩产及下一代惯性器件研发。</p>\n<div class=\"meta\">\n<span class=\"chip\">融资并购</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"lanchuan\">澜川微系统 · 企业详情 →</button>\n<span>公开时间 2026-12-25 20:05</span>\n<span>优先级 16 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/media/lanchuan-series-b\" target=\"_blank\" rel=\"noopener noreferrer\">惯导产业观察（示例占位）（行业媒体）</a></div>\n<div class=\"src\"><span class=\"src-label\">佐证来源</span><a href=\"https://example.com/fin/lanchuan-series-b\" target=\"_blank\" rel=\"noopener noreferrer\">传感财经（示例占位）（财经媒体）</a></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>3. 衡芯传感车规级MEMS加速度计通过AEC-Q100认证</h3>\n</div>\n<p class=\"summary\">衡芯传感宣布其车规级 MEMS 加速度计通过 AEC-Q100 Grade 1 认证，具备进入智能驾驶惯导模组供应链的资质条件。</p>\n<div class=\"meta\">\n<span class=\"chip\">技术标准</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"hengxin\">衡芯传感 · 企业详情 →</button>\n<span>公开时间 2026-12-25 14:00</span>\n<span>优先级 16 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/news/hengxin-aecq100\" target=\"_blank\" rel=\"noopener noreferrer\">衡芯传感公告（示例占位）（官方）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>其他重要动态<span class=\"hint\">B 级</span></h2>\n<p class=\"group-title\">公司动态</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>4. 衡芯传感任命新任首席技术官，负责MEMS陀螺研发</h3>\n</div>\n<p class=\"summary\">衡芯传感宣布任命新任首席技术官，将统筹 MEMS 陀螺仪与惯性测量单元的研发工作。</p>\n<div class=\"meta\">\n<span class=\"chip\">业绩人事</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"hengxin\">衡芯传感 · 企业详情 →</button>\n<span>公开时间 2026-12-25 15:00</span>\n<span>优先级 11 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/media/hengxin-cto\" target=\"_blank\" rel=\"noopener noreferrer\">惯导产业观察（示例占位）（行业媒体）</a></div>\n</article>\n<p class=\"group-title\">产品与技术</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>5. 云枢智航发布搭载国产MEMS惯导的配送无人机方案</h3>\n</div>\n<p class=\"summary\">云枢智航发布面向城市配送场景的无人机方案，集成国产 MEMS 惯导与视觉定位，抗卫星信号拒止能力提升。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"yunshu\">云枢智航 · 企业详情 →</button>\n<span>公开时间 2026-12-26 08:30</span>\n<span>优先级 8 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/general/yunshu-uav\" target=\"_blank\" rel=\"noopener noreferrer\">科技速览（示例占位）（综合媒体）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>本期统计</h2><ul class=\"plain\">\n<li>窗口内候选条目：10 条</li>\n<li>领域相关条目：7 条</li>\n<li>去重后事件：5 起</li>\n<li>入选条目：5 条（S 级 0 / A 级 3 / B 级 2）</li>\n<li>仅命中相邻领域词，无惯性导航核心词：1 条</li>\n<li>领域无关：1 条</li>\n<li>C 级（来源级别或影响不足）：1 条</li>\n</ul></section>\n<footer class=\"block footer\"><h2>来源与免责声明</h2>\n<p><strong>本期引用来源：</strong>北辰惯导官网（示例占位）（官方）、惯导产业观察（示例占位）（行业媒体）、传感财经（示例占位）（财经媒体）、衡芯传感公告（示例占位）（官方）、科技速览（示例占位）（综合媒体）</p>\n<p><strong>内容原则：</strong>仅呈现事实摘要并附原文链接，不全文转载、不摘编受版权保护内容；全部来源均来自白名单内合法公开渠道。</p>\n<p><strong>未入选说明：</strong>C 级条目 1 条（来源级别或影响不足，含自媒体线索，仅作备查，不进入聚类与佐证）。</p>\n<p><strong>免责声明：</strong>本报告内容基于合法公开渠道获取的信息整理，仅供参考，不构成任何投资、采购或技术决策建议。信息以原始来源为准，本产品不对其准确性、完整性与时效性作明示或默示保证。如来源方或权利人对内容有异议，请联系我们及时处理。</p>\n</footer>"
     },
     {
       "issue_id": "W2026-W52",
       "kind": "weekly",
-      "as_of": "2026-12-26T16:51:15+08:00",
-      "generated_at": "2026-12-26T16:51:15+08:00",
+      "as_of": "2026-12-26T12:00:00+08:00",
+      "title": "惯性导航产业情报周报 · 2026 年第 52 周",
+      "period_label": "2026-12-19 ~ 2026-12-26",
+      "generated_at": "2026-12-26T17:00:06+08:00",
       "selected": 5,
-      "md": "/home/runner/work/inertial_news/inertial_news/reports/weekly/W2026-W52.md",
-      "html": "/home/runner/work/inertial_news/inertial_news/reports/weekly/W2026-W52.html"
+      "md": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\weekly\\W2026-W52.md",
+      "html": "D:\\Installs\\新建文件夹 (2)\\WorkSpace\\2026-12-26-15-19-49\\inertial-news-monitor\\reports\\weekly\\W2026-W52.html",
+      "fragment": "<header class=\"hero\">\n<p class=\"kicker\">INERTIAL NAVIGATION INTELLIGENCE · WEEKLY</p>\n<h1>惯性导航产业情报周报 · 2026 年第 52 周</h1>\n<div class=\"meta-line\">\n<span>期号 W2026-W52</span>\n<span>覆盖 2026-12-19 ~ 2026-12-26</span>\n<span>生成 2026-12-26 17:00</span>\n</div>\n<div class=\"hero-actions\"><button type=\"button\" class=\"dir-btn\" data-directory>企业名录 · 100 家 →</button></div>\n</header>\n<section class=\"stats\"><div class=\"stat\"><b>16</b><span>窗口内条目</span></div><div class=\"stat\"><b>10</b><span>去重后事件</span></div><div class=\"stat\"><b>5</b><span>入选条目</span></div><div class=\"stat\"><b>5</b><span>日报已覆盖</span></div></section>\n<section class=\"block\"><h2>本周概览</h2>\n<p class=\"note\">本期（2026-12-19 ~ 2026-12-26）共扫描窗口内条目 16 条，领域相关 13 条，去重后 10 起事件；入选 5 条（S 级 1 / A 级 3 / B 级 1）。另有 5 起事件已由日报覆盖，未重复计入。</p></section>\n<section class=\"block\"><h2>重点事件回顾<span class=\"hint\">S / A 级</span></h2>\n<article class=\"entry t-S\">\n<div class=\"entry-top\">\n<span class=\"tier\">S 级</span>\n<h3>1. 工信部门发布智能传感器产业三年行动计划，明确惯性器件自主化目标</h3>\n</div>\n<p class=\"summary\">行动计划提出到 2028 年提升高精度惯性器件自主保障能力，重点支持 MEMS 陀螺、光纤陀螺及组合导航技术攻关。</p>\n<div class=\"meta\">\n<span class=\"chip\">政策</span>\n<span>公开时间 2026-12-23 10:00</span>\n<span>优先级 18 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/policy/sensor-action-plan\" target=\"_blank\" rel=\"noopener noreferrer\">行业主管部门公开公告（示例占位）（监管部门）</a></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>2. 澜川微系统推出微型光纤陀螺仪，体积缩小40%</h3>\n</div>\n<p class=\"summary\">澜川微系统发布新一代微型光纤陀螺仪，体积较上一代缩小 40%，主要面向无人机与车载稳定平台。</p>\n<div class=\"meta\">\n<span class=\"chip\">产品发布</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"lanchuan\">澜川微系统 · 企业详情 →</button>\n<span>公开时间 2026-12-22 11:15</span>\n<span>优先级 14 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/media/lanchuan-fog-mini\" target=\"_blank\" rel=\"noopener noreferrer\">惯导产业观察（示例占位）（行业媒体）</a></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>3. 北辰惯导中标工程机械龙头企业惯导系统批量订单</h3>\n</div>\n<p class=\"summary\">北辰惯导中标某工程机械龙头企业的惯导系统批量采购项目，将为其挖掘机与矿卡机型提供姿态测量与定位产品。</p>\n<div class=\"meta\">\n<span class=\"chip\">订单合作</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"beichen\">北辰惯导 · 企业详情 →</button>\n<span>公开时间 2026-12-21 15:30</span>\n<span>优先级 14 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/news/beichen-order\" target=\"_blank\" rel=\"noopener noreferrer\">北辰惯导官网（示例占位）（官方）</a></div>\n</article>\n<article class=\"entry t-A\">\n<div class=\"entry-top\">\n<span class=\"tier\">A 级</span>\n<h3>4. 衡芯传感与云枢智航签署战略合作协议，惯导产品进入无人机供应链</h3>\n</div>\n<p class=\"summary\">双方签署战略合作协议，衡芯传感的 MEMS 惯导模组将进入云枢智航无人机供应体系，首批产品预计明年二季度交付。</p>\n<div class=\"meta\">\n<span class=\"chip\">订单合作</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"hengxin\">衡芯传感 · 企业详情 →</button>\n<span>公开时间 2026-12-24 15:00</span>\n<span>优先级 13 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/media/hengxin-yunshu-coop\" target=\"_blank\" rel=\"noopener noreferrer\">惯导产业观察（示例占位）（行业媒体）</a></div>\n<div class=\"src\"><span class=\"src-label\">佐证来源</span><a href=\"https://example.com/general/hengxin-yunshu\" target=\"_blank\" rel=\"noopener noreferrer\">科技速览（示例占位）（综合媒体）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>分类板块<span class=\"hint\">B 级动态</span></h2>\n<p class=\"group-title\">公司动态</p>\n<article class=\"entry t-B\">\n<div class=\"entry-top\">\n<span class=\"tier\">B 级</span>\n<h3>5. 衡芯传感前三季度营收同比增长35%，惯导业务收入占比提升至42%</h3>\n</div>\n<p class=\"summary\">衡芯传感披露前三季度经营数据，营收同比增长 35%，其中惯性导航相关业务收入占比提升至 42%。</p>\n<div class=\"meta\">\n<span class=\"chip\">业绩人事</span>\n<button type=\"button\" class=\"chip entity\" data-company=\"hengxin\">衡芯传感 · 企业详情 →</button>\n<span>公开时间 2026-12-22 09:30</span>\n<span>优先级 10 分</span>\n</div>\n<div class=\"src\"><span class=\"src-label\">主来源</span><a href=\"https://example.com/fin/hengxin-revenue\" target=\"_blank\" rel=\"noopener noreferrer\">传感财经（示例占位）（财经媒体）</a></div>\n</article>\n</section>\n<section class=\"block\"><h2>趋势观察</h2><ul class=\"plain\">\n<li>事件类型分布（共 5 起）：订单合作 2 起、业绩人事 1 起、产品发布 1 起、政策 1 起。</li>\n<li>活跃主体：衡芯传感（2 起）、澜川微系统（1 起）、北辰惯导（1 起）。</li>\n<li>去重与覆盖：窗口内去重后共 10 起事件；5 起已由日报发布未重复计入；1 条 C 级条目（含自媒体线索）未入选。</li>\n</ul></section>\n<section class=\"block\"><h2>下周关注提示</h2><p class=\"empty\">暂无公开确定事项（可由编辑人工补充）。</p></section>\n<footer class=\"block footer\"><h2>来源与免责声明</h2>\n<p><strong>本期引用来源：</strong>行业主管部门公开公告（示例占位）（监管部门）、惯导产业观察（示例占位）（行业媒体）、北辰惯导官网（示例占位）（官方）、科技速览（示例占位）（综合媒体）、传感财经（示例占位）（财经媒体）</p>\n<p><strong>内容原则：</strong>仅呈现事实摘要并附原文链接，不全文转载、不摘编受版权保护内容；全部来源均来自白名单内合法公开渠道。</p>\n<p><strong>未入选说明：</strong>C 级条目 1 条（来源级别或影响不足，含自媒体线索，仅作备查，不进入聚类与佐证）。</p>\n<p><strong>免责声明：</strong>本报告内容基于合法公开渠道获取的信息整理，仅供参考，不构成任何投资、采购或技术决策建议。信息以原始来源为准，本产品不对其准确性、完整性与时效性作明示或默示保证。如来源方或权利人对内容有异议，请联系我们及时处理。</p>\n</footer>"
     }
   ]
 }

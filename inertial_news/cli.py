@@ -104,14 +104,15 @@ def _generate(args) -> int:
 
     st = rep["stats"]
     t = st["tiers"]
-    store.record_issue({
-        "issue_id": rep["issue_id"], "kind": kind, "as_of": rep["as_of"],
-        "generated_at": rep["generated_at"], "selected": st["selected"],
-        "md": str(md_path), "html": str(html_path),
-    })
-
     slugs = company_pages.slug_map()
     company_data = company_pages.build_company_data(store)
+    fragment = render.render_report_fragment(rep, slugs, company_data)
+    store.record_issue({
+        "issue_id": rep["issue_id"], "kind": kind, "as_of": rep["as_of"],
+        "title": rep["title"], "period_label": rep["period_label"],
+        "generated_at": rep["generated_at"], "selected": st["selected"],
+        "md": str(md_path), "html": str(html_path), "fragment": fragment,
+    })
     md_path.write_text(render.render_markdown(rep, slugs), encoding="utf-8")
     html_path.write_text(render.render_html(rep, slugs, company_data), encoding="utf-8")
     store.save()
