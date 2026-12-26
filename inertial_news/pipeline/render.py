@@ -14,6 +14,10 @@ KICKER = {
 COMPANY_BASE = "../companies"
 
 
+def _is_demo_url(url: str | None) -> bool:
+    return "example.com" in (url or "")
+
+
 def _entity_link(cluster: dict, company_slugs: dict[str, str] | None) -> tuple[str | None, str | None]:
     entity = cluster.get("entity")
     if not entity or not company_slugs:
@@ -43,10 +47,12 @@ def md_entry(c: dict, n: int, company_slugs: dict[str, str] | None = None) -> st
     entity, slug = _entity_link(c, company_slugs)
     if slug:
         lines.append(f"- **相关企业**：{entity}（[企业详情]({COMPANY_BASE}/{slug}.html)）")
-    lines.append(f"- **主来源**：{m['source_name']}（{m['source_category']}）— <{p['url']}>")
+    src_tail = "示例占位链接（演示数据）" if _is_demo_url(p["url"]) else f"<{p['url']}>"
+    lines.append(f"- **主来源**：{m['source_name']}（{m['source_category']}）— {src_tail}")
     for s in c["supporters"]:
         sm = s["_meta"]
-        lines.append(f"- **佐证来源**：{sm['source_name']}（{sm['source_category']}）— <{s['url']}>")
+        tail = "示例占位链接（演示数据）" if _is_demo_url(s["url"]) else f"<{s['url']}>"
+        lines.append(f"- **佐证来源**：{sm['source_name']}（{sm['source_category']}）— {tail}")
     lines.append("")
     return "\n".join(lines)
 
@@ -312,14 +318,28 @@ def html_entry(c: dict, n: int, company_slugs: dict[str, str] | None = None) -> 
         f'<span>公开时间 {esc(fmt_time(p["published_at"]))}</span>',
         f'<span>优先级 {m["score"]} 分</span>',
         "</div>",
-        f'<div class="src"><span class="src-label">主来源</span><a href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">{esc(m["source_name"])}（{esc(m["source_category"])}）</a></div>',
     ]
+    if _is_demo_url(p["url"]):
+        parts.append(
+            f'<div class="src"><span class="src-label">主来源</span>{esc(m["source_name"])}（{esc(m["source_category"])}）'
+            '<span class="demo-badge">示例占位</span></div>'
+        )
+    else:
+        parts.append(
+            f'<div class="src"><span class="src-label">主来源</span><a href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">{esc(m["source_name"])}（{esc(m["source_category"])}）</a></div>'
+        )
     for s in c["supporters"]:
         sm = s["_meta"]
-        parts.append(
-            f'<div class="src"><span class="src-label">佐证来源</span>'
-            f'<a href="{esc(s["url"])}" target="_blank" rel="noopener noreferrer">{esc(sm["source_name"])}（{esc(sm["source_category"])}）</a></div>'
-        )
+        if _is_demo_url(s["url"]):
+            parts.append(
+                f'<div class="src"><span class="src-label">佐证来源</span>{esc(sm["source_name"])}（{esc(sm["source_category"])}）'
+                '<span class="demo-badge">示例占位</span></div>'
+            )
+        else:
+            parts.append(
+                f'<div class="src"><span class="src-label">佐证来源</span>'
+                f'<a href="{esc(s["url"])}" target="_blank" rel="noopener noreferrer">{esc(sm["source_name"])}（{esc(sm["source_category"])}）</a></div>'
+            )
     parts.append("</article>")
     return "\n".join(parts)
 

@@ -148,13 +148,13 @@ def _sorted_related(profile: dict, related: list[dict], sources: dict[str, dict]
         {
             "date": it["published_at"][:10],
             "title": it["title"],
-            "url": it["url"],
+            "url": "" if "example.com" in it["url"] else it["url"],
             "source": sources.get(it["source_id"], {}).get("name", "未知来源"),
             "published_at": fmt_time(it["published_at"]),
             "issues": list(it.get("published_in", [])),
             "type": "",
             "summary": it.get("summary_ai") or it.get("summary", ""),
-            "demo": False,
+            "demo": "example.com" in it["url"],
         }
         for it in related[:12]
     ]
