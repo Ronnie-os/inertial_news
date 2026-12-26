@@ -25,6 +25,7 @@ body{background:var(--bg)}
 .crumb a{color:var(--accent);text-decoration:none}
 .crumb a:hover{text-decoration:underline}
 .home-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.home-cards-2{grid-template-columns:repeat(2,1fr)}
 .home-card{display:block;border:1px solid var(--line);border-radius:12px;padding:15px 16px;background:#fcfdfe;color:inherit}
 .home-card:hover{border-color:#9fbcd4;text-decoration:none;box-shadow:0 4px 14px rgba(15,44,72,.07)}
 .home-card h3{margin:0 0 4px;font-size:15.5px;color:var(--ink)}
@@ -89,7 +90,7 @@ SITE_JS = """
   }
   function footerHtml() {
     return '<footer class="block footer">'
-      + '<p><strong>更新说明：</strong>本站由定时任务每周一抓取白名单内合法公开订阅源并重新生成；内容仅作事实摘要与原文链接，不全文转载。</p>'
+      + '<p><strong>更新说明：</strong>本站由定时任务每周一抓取白名单内 Bing 新闻中文公开 RSS 并重新生成；内容仅作事实摘要与原文链接，不全文转载。</p>'
       + '<p><strong>免责声明：</strong>' + esc(site.disclaimer || '') + '</p>'
       + '</footer>';
   }
@@ -101,19 +102,17 @@ SITE_JS = """
     var h = '<header class="hero"><p class="kicker">INERTIAL NAVIGATION INTELLIGENCE</p><h1>惯性导航产业情报监测</h1>';
     h += '<div class="meta-line"><span>收录企业 ' + realKeys.length + ' 家' + (demoKeys.length ? '（另附示例 ' + demoKeys.length + ' 家）' : '') + '</span>';
     h += '<span>期次记录 ' + issues.length + ' 条</span><span>仅基于白名单内合法公开渠道</span></div></header>';
-    h += '<section class="block"><h2>最新报告</h2><div class="home-cards">';
-    var d = latest('daily'), w = latest('weekly');
-    var dm = d ? issueMeta(d) : null, wm = w ? issueMeta(w) : null;
-    h += homeCard(d ? '#/daily/' + esc(d) : '#/daily', '日报' + (d ? ' · ' + esc(d) : ''), dm ? '覆盖 ' + esc(dm.period_label || '') + ' · 入选 ' + esc(String(dm.selected || 0)) + ' 条' : '暂无日报');
+    h += '<section class="block"><h2>周报与名录</h2><div class="home-cards home-cards-2">';
+    var w = latest('weekly');
+    var wm = w ? issueMeta(w) : null;
     h += homeCard(w ? '#/weekly/' + esc(w) : '#/weekly', '周报' + (w ? ' · ' + esc(w) : ''), wm ? '覆盖 ' + esc(wm.period_label || '') + ' · 入选 ' + esc(String(wm.selected || 0)) + ' 条' : '暂无周报');
     h += homeCard('#/companies', '相关企业名录', '国内外 ' + realKeys.length + ' 家企业，按首字母 A–Z 排序，支持搜索');
     h += '</div></section>';
-    if (issues.length) {
-      h += '<section class="block"><h2>历史期次</h2><ul class="plain">';
-      issues.forEach(function (i) {
-        var kind = i.kind === 'daily' ? '日报' : '周报';
-        var href = (i.kind === 'daily' ? '#/daily/' : '#/weekly/') + esc(i.issue_id);
-        h += '<li><a href="' + esc(href) + '">' + esc(kind + ' ' + i.issue_id) + '</a><span class="home-muted">（入选 ' + esc(String(i.selected || 0)) + ' 条 · 生成 ' + esc(fmt(i.generated_at)) + '）</span></li>';
+    var weeklyIssues = issues.filter(function (i) { return i.kind === 'weekly'; });
+    if (weeklyIssues.length) {
+      h += '<section class="block"><h2>往期周报</h2><ul class="plain">';
+      weeklyIssues.forEach(function (i) {
+        h += '<li><a href="#/weekly/' + esc(i.issue_id) + '">周报 ' + esc(i.issue_id) + '</a><span class="home-muted">（入选 ' + esc(String(i.selected || 0)) + ' 条 · 生成 ' + esc(fmt(i.generated_at)) + '）</span></li>';
       });
       h += '</ul></section>';
     }
@@ -259,7 +258,6 @@ SITE_JS = """
     var raw = (location.hash || '#/').replace(/^#/, '');
     if (!raw || raw === '/') return { name: 'home' };
     var parts = raw.replace(/^\\/+/, '').split('/');
-    if (parts[0] === 'daily') return { name: 'report', kind: 'daily', id: parts[1] || latest('daily') };
     if (parts[0] === 'weekly') return { name: 'report', kind: 'weekly', id: parts[1] || latest('weekly') };
     if (parts[0] === 'companies') return { name: 'companies' };
     if (parts[0] === 'company') return { name: 'company', slug: parts[1] || '' };
@@ -366,7 +364,6 @@ def render_site_index(store) -> str:
         '<a class="brand" href="#/">惯性导航情报</a>'
         '<nav class="nav">'
         '<a href="#/" data-nav="home">首页</a>'
-        '<a href="#/daily" data-nav="daily">日报</a>'
         '<a href="#/weekly" data-nav="weekly">周报</a>'
         '<a href="#/companies" data-nav="companies">企业名录</a>'
         "</nav></div></header>\n"

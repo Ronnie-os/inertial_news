@@ -4,8 +4,17 @@ from __future__ import annotations
 import re
 
 
+def has_term(low_text: str, term: str) -> bool:
+    """中文按子串命中；英文/数字词按词边界命中，避免 IMU 命中 stimulus 之类误判。"""
+    t = term.lower()
+    if t.isascii() and re.search(r"[a-z0-9]", t):
+        pattern = r"(?<![a-z0-9])" + re.escape(t) + r"(?![a-z0-9])"
+        return re.search(pattern, low_text) is not None
+    return t in low_text
+
+
 def _hits(low_text: str, terms: list[str]) -> list[str]:
-    return sorted({t for t in terms if t.lower() in low_text}, key=len, reverse=True)
+    return sorted({t for t in terms if has_term(low_text, t)}, key=len, reverse=True)
 
 
 def term_hits(title: str, summary: str, kw: dict) -> tuple[list[str], list[str]]:
@@ -40,8 +49,8 @@ def classify_event(title: str, summary: str, kw: dict) -> str:
 
 def impact_bonus(title: str, summary: str, kw: dict) -> int:
     low = f"{title} {summary}".lower()
-    s_hits = sum(1 for t in kw.get("impact_terms", {}).get("S", []) if t.lower() in low)
-    a_hits = sum(1 for t in kw.get("impact_terms", {}).get("A", []) if t.lower() in low)
+    s_hits = sum(1 for t in kw.get("impact_terms", {}).get("S", []) if has_term(low, t))
+    a_hits = sum(1 for t in kw.get("impact_terms", {}).get("A", []) if has_term(low, t))
     return min(3, s_hits * 2 + a_hits)
 
 

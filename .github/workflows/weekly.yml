@@ -40,11 +40,10 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: python -m inertial_news enrich --limit 30
 
-      - name: Build reports, company pages and site index
+      - name: Build weekly report, company pages and site index
         env:
           PYTHONUTF8: "1"
         run: |
-          python -m inertial_news daily
           python -m inertial_news weekly
           python -m inertial_news companies
           touch reports/.nojekyll

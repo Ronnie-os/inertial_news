@@ -99,9 +99,6 @@ def _generate(args) -> int:
     md_path = subdir / f"{rep['issue_id']}.md"
     html_path = subdir / f"{rep['issue_id']}.html"
 
-    if kind == "daily":
-        store.mark_published([it["id"] for c in rep["selected"] for it in c["items"]], rep["issue_id"])
-
     st = rep["stats"]
     t = st["tiers"]
     slugs = company_pages.slug_map()
@@ -171,10 +168,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_import.add_argument("path", help="条目 JSON 路径")
     p_import.set_defaults(func=cmd_import)
 
-    for kind in ("daily", "weekly"):
-        sp = sub.add_parser(kind, help=f"生成{'日报' if kind == 'daily' else '周报'}")
-        sp.add_argument("--as-of", dest="as_of", default=None, help="截止时间 ISO8601，如 2026-12-26T12:00:00+08:00")
-        sp.set_defaults(func=_generate, kind=kind)
+    sp = sub.add_parser("weekly", help="生成周报（每周一自动更新，不再生成日报）")
+    sp.add_argument("--as-of", dest="as_of", default=None, help="截止时间 ISO8601，如 2026-12-26T12:00:00+08:00")
+    sp.set_defaults(func=_generate, kind="weekly")
 
     p_enrich = sub.add_parser("enrich", help="用 DeepSeek 为已入库条目生成事实型摘要（需 DEEPSEEK_API_KEY）")
     p_enrich.add_argument("--limit", type=int, default=20, help="本次最多处理条数")

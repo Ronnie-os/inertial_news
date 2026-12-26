@@ -57,7 +57,6 @@ python -m inertial_news status
 | `check-sources` | 校验白名单内每个来源的合规字段，输出是否可拉取 |
 | `fetch` | 仅拉取 `enabled=true` 且通过合规校验的公开 RSS/Atom 源；示例白名单全部关闭，命令会跳过 |
 | `import <path>` | 导入人工整理/演示 JSON 条目（校验必填字段、URL 协议、来源白名单） |
-| `daily --as-of <ISO8601>` | 生成日报（窗口 = 截止时间前 24h） |
 | `weekly --as-of <ISO8601>` | 生成周报（窗口 = 截止时间前 7 天） |
 | `companies` | 生成 `reports/companies/` 下各企业详情页与名录索引（`daily`/`weekly` 生成时会自动刷新） |
 | `enrich --limit N` | 使用 DeepSeek 为已入库条目生成事实型中文摘要（需 `DEEPSEEK_API_KEY`，未配置则跳过） |
@@ -87,6 +86,10 @@ python -m inertial_news status
 4. **版权**：报告仅输出摘要（≤280 字）与原文链接，不保存/转载全文；模板固定附内容原则与免责声明。
 5. **人工审核位**：`fetch` 仅把条目入库，进入日报前仍由规则筛选；正式发布前建议保留人工复核环节（`--as-of` 便于先出稿后审核）。
 
+## 更新节奏
+
+已取消日报，仅保留周报：每周一 08:00（北京时间）运行一次，抓取 Bing 新闻中文检索公开 RSS（9 组中文关键词，聚合中文媒体公开报道）并重新生成周报、企业页与站点首页。
+
 ## 页面跳转（单文件站点）
 
 `reports/index.html` 是一个内嵌全部内容的 hash 路由单文件站点：首页 `#/`、日报 `#/daily/<期号>`、周报 `#/weekly/<期号>`、企业名录 `#/companies`、企业详情 `#/company/<slug>`。顶部导航（首页 / 日报 / 周报 / 企业名录）、报告里的「企业名录」「企业详情」按钮、名录/详情间的往返链接都在这一个文件内切换，不依赖跨文件相对路径，在 GitHub Pages、本地 file:// 和单文件预览环境均可正常跳转；`reports/daily|weekly/*.html` 与 `reports/companies/*.html` 仍作为可直接访问的独立静态页保留（页面内返回链接指向 `../index.html` 的对应路由）。
@@ -94,7 +97,7 @@ python -m inertial_news status
 ## 每周自动更新（GitHub Actions + GitHub Pages）
 
 仓库已内置 `.github/workflows/weekly.yml`：每周一 UTC 00:00（北京时间 08:00）自动执行
-`fetch（仅白名单已启用公开源）→ enrich（DeepSeek 摘要，需配置密钥）→ daily → weekly → companies → 生成 reports/index.html → 提交 → 部署 GitHub Pages`，也支持手动 Run workflow。
+`fetch（Bing 新闻中文检索公开 RSS）→ enrich（DeepSeek 摘要，需配置密钥）→ weekly → companies → 生成 reports/index.html → 提交 → 部署 GitHub Pages`，也支持手动 Run workflow。
 
 启用步骤：
 1. 将 `inertial-news-monitor/` 作为仓库根目录推送到 GitHub。
